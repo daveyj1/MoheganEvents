@@ -1,13 +1,14 @@
 {
   "expo": {
-    "name": "moheganSun-tmp",
-    "slug": "moheganSun-tmp",
+    "name": "Mohegan Sun",
+    "slug": "mohegansun",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourteam.mohegansun"
     },
     "android": {
       "adaptiveIcon": {
@@ -16,10 +17,16 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.yourteam.mohegansun"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "scheme": "mohegansun",
+    "plugins": ["expo-router", "expo-status-bar"],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
