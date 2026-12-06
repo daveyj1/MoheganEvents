@@ -1,4 +1,5 @@
-import { Image, StyleSheet, Text, View } from "react-native";
+import { Image, Pressable, StyleSheet, Text, View } from "react-native";
+import { Link } from "expo-router";
 import { colors, text } from "@/constants/theme";
 import { getImageUrl, type Event } from "@/data/events";
 import { formatDate } from "@/utils/formatDate";
@@ -10,29 +11,31 @@ type EventTileProps = {
 
 export function EventTile({ event }: EventTileProps) {
   return (
-    <View style={styles.card}>
-      <View style={styles.imageContainer}>
-        <Image
-          source={{ uri: getImageUrl(event.carousel) }}
-          style={styles.image}
-          resizeMode="cover"
-          accessibilityLabel={event.title}
-        />
-      </View>
-      <View>
-        <View style={styles.dateBar}>
-          <Text style={styles.dateText}>{formatDate(event.startDate)}</Text>
+    <Link href={{ pathname: "/event/[id]", params: { id: event.id } }} asChild>
+      <Pressable style={styles.card} accessibilityRole="link">
+        <View style={styles.imageContainer}>
+          <Image
+            source={{ uri: getImageUrl(event.carousel) }}
+            style={styles.image}
+            resizeMode="cover"
+            accessibilityLabel={event.title}
+          />
         </View>
-        <View style={styles.details}>
-          <Text style={text.header}>{event.title}</Text>
-          {event?.location && (
-            <Text style={text.body}>
-              {formatTime(event.startDate)} at {event.location}
-            </Text>
-          )}
+        <View>
+          <View style={styles.dateBar}>
+            <Text style={styles.dateText}>{formatDate(event.startDate)}</Text>
+          </View>
+          <View style={styles.details}>
+            <Text style={text.header}>{event.title}</Text>
+            {event?.location && (
+              <Text style={text.body}>
+                {formatTime(event.startDate)} at {event.location}
+              </Text>
+            )}
+          </View>
         </View>
-      </View>
-    </View>
+      </Pressable>
+    </Link>
   );
 }
 

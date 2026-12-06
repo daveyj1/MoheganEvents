@@ -5,12 +5,17 @@ export const colors = {
   purple: 'rgb(52, 36, 65)',
   white: 'rgb(252, 252, 252)',
   gray: 'rgb(33, 33, 33)',
-  lightGray: 'rgb(183, 176, 173)',
+  lightGray: 'rgb(149, 143, 140)',
   background: 'rgb(240, 236, 229)',
   pinkBackground: 'rgb(221, 207, 226)',
 };
 
 export const text = {
+  subText: {
+    fontSize: 16,
+    fontWeight: 'medium',
+    color: colors.lightGray
+  },
   body: {
     fontSize: 16,
     fontWeight: 'medium',
@@ -21,4 +26,9 @@ export const text = {
     fontWeight: 'bold',
     color: colors.purple,
   },
+  header2: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: colors.purple,
+  }
 } as const;
