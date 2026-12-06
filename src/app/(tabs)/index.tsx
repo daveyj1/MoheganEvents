@@ -2,25 +2,29 @@ import { useEffect, useState } from "react";
 import {
   ActivityIndicator,
   FlatList,
-  LayoutAnimation,
   Pressable,
   StyleSheet,
+  Text,
   View,
 } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import {
+  BottomSheet,
   CalendarModal,
   DateRangePill,
   EventTile,
+  FilterDropdown,
   FilterPills,
+  PrimaryButton,
   SearchBar,
 } from "@/components";
-import { colors } from "../constants/theme";
+import { colors, text } from "@/constants/theme";
 import { ALL_TYPES, EVENT_TYPES } from "@/constants/eventTypes";
 import { ALL_VENUES, VENUES } from "@/constants/venues";
 import { ALL_CATEGORIES, PROMO_CATEGORIES } from "@/constants/promoCategories";
-import { getEvents, type Event } from "../data/events";
+import { getEvents, type Event } from "@/data/events";
 import { filterEvents } from "@/utils/filterEvents";
+import { formatDateRange } from "@/utils/formatDate";
 
 export default function Index() {
   const [events, setEvents] = useState<Event[] | null>(null);
@@ -43,14 +47,26 @@ export default function Index() {
     endDate,
   });
 
+  const activeFilters: string[] = [];
+  if (selectedType !== ALL_TYPES) activeFilters.push(selectedType);
+  if (selectedVenue !== ALL_VENUES) activeFilters.push(selectedVenue);
+  if (selectedCategory !== ALL_CATEGORIES) activeFilters.push(selectedCategory);
+  if (startDate !== null)
+    activeFilters.push(formatDateRange(startDate, endDate));
+
+  const hasActiveFilters = activeFilters.length > 0;
+
+  function clearFilters() {
+    setSelectedType(ALL_TYPES);
+    setSelectedVenue(ALL_VENUES);
+    setSelectedCategory(ALL_CATEGORIES);
+    setStartDate(null);
+    setEndDate(null);
+  }
+
   useEffect(() => {
     getEvents().then(setEvents);
   }, []);
-
-  function toggleFilters() {
-    LayoutAnimation.configureNext(LayoutAnimation.Presets.easeInEaseOut);
-    setAreFiltersOpen((isOpen) => !isOpen);
-  }
 
   if (events === null) {
     return (
@@ -67,11 +83,10 @@ export default function Index() {
           <SearchBar value={searchText} onChangeText={setSearchText} />
         </View>
         <Pressable
-          onPress={toggleFilters}
+          onPress={() => setAreFiltersOpen(true)}
           style={[styles.iconButton, areFiltersOpen && styles.iconButtonActive]}
           accessibilityRole="button"
-          accessibilityLabel={areFiltersOpen ? "Hide filters" : "Show filters"}
-          accessibilityState={{ expanded: areFiltersOpen }}>
+          accessibilityLabel="Show filters">
           <Ionicons
             name="options-outline"
             size={24}
@@ -79,55 +94,68 @@ export default function Index() {
           />
         </Pressable>
       </View>
-      {areFiltersOpen && (
-        <>
-          <FilterPills
-            options={EVENT_TYPES}
-            selected={selectedType}
-            onSelect={setSelectedType}
+      {hasActiveFilters && <FilterPills options={activeFilters} />}
+      <BottomSheet
+        visible={areFiltersOpen}
+        title="Filters"
+        onClose={() => setAreFiltersOpen(false)}>
+        <FilterDropdown
+          label="Event Type"
+          options={EVENT_TYPES}
+          selected={selectedType}
+          onSelect={setSelectedType}
+        />
+        <FilterDropdown
+          label="Venue"
+          options={VENUES}
+          selected={selectedVenue}
+          onSelect={setSelectedVenue}
+        />
+        <FilterDropdown
+          label="Category"
+          options={PROMO_CATEGORIES}
+          selected={selectedCategory}
+          onSelect={setSelectedCategory}
+        />
+        <Text style={styles.sectionLabel}>Dates</Text>
+        <View style={styles.toolbar}>
+          <Pressable
+            onPress={() => setIsCalendarOpen(true)}
+            style={styles.iconButton}
+            accessibilityRole="button"
+            accessibilityLabel="Filter by dates">
+            <Ionicons name="calendar-outline" size={24} color={colors.pink} />
+          </Pressable>
+          {startDate !== null && (
+            <DateRangePill
+              startDate={startDate}
+              endDate={endDate}
+              onClear={() => {
+                setStartDate(null);
+                setEndDate(null);
+              }}
+            />
+          )}
+        </View>
+        <CalendarModal
+          visible={isCalendarOpen}
+          startDate={startDate}
+          endDate={endDate}
+          onApply={(start, end) => {
+            setStartDate(start);
+            setEndDate(end);
+            setIsCalendarOpen(false);
+          }}
+          onCancel={() => setIsCalendarOpen(false)}
+        />
+        <View style={styles.clearButton}>
+          <PrimaryButton
+            title="Clear Filters"
+            onPress={clearFilters}
+            disabled={!hasActiveFilters}
           />
-          <FilterPills
-            options={VENUES}
-            selected={selectedVenue}
-            onSelect={setSelectedVenue}
-          />
-          <FilterPills
-            options={PROMO_CATEGORIES}
-            selected={selectedCategory}
-            onSelect={setSelectedCategory}
-          />
-          <View style={styles.toolbar}>
-            <Pressable
-              onPress={() => setIsCalendarOpen(true)}
-              style={styles.iconButton}
-              accessibilityRole="button"
-              accessibilityLabel="Filter by dates">
-              <Ionicons name="calendar-outline" size={24} color={colors.pink} />
-            </Pressable>
-            {startDate !== null && (
-              <DateRangePill
-                startDate={startDate}
-                endDate={endDate}
-                onClear={() => {
-                  setStartDate(null);
-                  setEndDate(null);
-                }}
-              />
-            )}
-          </View>
-        </>
-      )}
-      <CalendarModal
-        visible={isCalendarOpen}
-        startDate={startDate}
-        endDate={endDate}
-        onApply={(start, end) => {
-          setStartDate(start);
-          setEndDate(end);
-          setIsCalendarOpen(false);
-        }}
-        onCancel={() => setIsCalendarOpen(false)}
-      />
+        </View>
+      </BottomSheet>
       <FlatList
         data={visibleEvents.slice(0, 20)}
         keyExtractor={(event) => event.id}
@@ -158,12 +186,21 @@ const styles = StyleSheet.create({
   searchBar: {
     flex: 1,
   },
+  sectionLabel: {
+    ...text.subText,
+    paddingHorizontal: 16,
+    marginTop: 4,
+  },
   toolbar: {
     width: "100%",
     flexDirection: "row",
     alignItems: "center",
     gap: 8,
     paddingHorizontal: 8,
+    paddingBottom: 8,
+  },
+  clearButton: {
+    paddingHorizontal: 16,
   },
   iconButton: {
     borderWidth: 2,

@@ -5,6 +5,7 @@ import { colors, text } from "@/constants/theme";
 import { router, useLocalSearchParams } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { PrimaryButton } from "@/components";
+import { addPurchase } from "@/data/purchases";
 
 export default function TicketsSheet() {
   const [count, setCount] = useState<number>(0);
@@ -57,7 +58,9 @@ export default function TicketsSheet() {
       <View style={[styles.footer, { paddingBottom: insets.bottom }]}>
         <PrimaryButton
           title={"Purchase - $XX.XX"}
-          onPress={() => {
+          disabled={count === 0}
+          onPress={async () => {
+            await addPurchase(id, count);
             router.back();
             router.push({
               pathname: "/event/[id]/confirmation",

@@ -1,10 +1,10 @@
-import { Pressable, ScrollView, StyleSheet, Text } from "react-native";
+import { Pressable, ScrollView, StyleSheet, Text, View } from "react-native";
 import { colors, text } from "@/constants/theme";
 
 type FilterPillsProps = {
   options: string[];
-  selected: string;
-  onSelect: (option: string) => void;
+  selected?: string;
+  onSelect?: (option: string) => void;
 };
 
 export function FilterPills({ options, selected, onSelect }: FilterPillsProps) {
@@ -16,6 +16,13 @@ export function FilterPills({ options, selected, onSelect }: FilterPillsProps) {
       contentContainerStyle={styles.row}>
       {options.map((option) => {
         const isSelected = option === selected;
+        if (onSelect === undefined) {
+          return (
+            <View key={option} style={styles.pill}>
+              <Text style={styles.pillText}>{option}</Text>
+            </View>
+          );
+        }
 
         return (
           <Pressable
@@ -49,7 +56,7 @@ const styles = StyleSheet.create({
   pill: {
     borderWidth: 2,
     borderColor: colors.pink,
-    borderRadius: 999, // fully rounded ends
+    borderRadius: 999,
     paddingHorizontal: 16,
     paddingVertical: 8,
     backgroundColor: "white",

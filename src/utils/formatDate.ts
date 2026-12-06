@@ -51,3 +51,9 @@ export function formatDateTime(dateString: string): string {
 
   return `${weekday}, ${monthName} ${dayText}, ${year} - ${hour12}:${minuteText} ${period}`;
 }
+
+// A date filter as short text: "Dec 8" for one day, "Dec 8 – Dec 12" for a range
+export function formatDateRange(startDate: string, endDate: string | null): string {
+  if (endDate === null || endDate === startDate) return formatShortDate(startDate);
+  return `${formatShortDate(startDate)} – ${formatShortDate(endDate)}`;
+}

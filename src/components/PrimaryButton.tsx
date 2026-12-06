@@ -6,6 +6,7 @@ type PrimaryButtonProps = {
   onPress?: () => void;
   backgroundColor?: string;
   textColor?: string;
+  disabled?: boolean;
 };
 
 export function PrimaryButton({
@@ -13,16 +14,20 @@ export function PrimaryButton({
   onPress,
   backgroundColor,
   textColor,
+  disabled = false,
 }: PrimaryButtonProps) {
   return (
     <Pressable
       onPress={onPress}
+      disabled={disabled}
       style={({ pressed }) => [
         styles.button,
         backgroundColor !== undefined && { backgroundColor },
         pressed && styles.pressed,
+        disabled && styles.disabled,
       ]}
-      accessibilityRole="button">
+      accessibilityRole="button"
+      accessibilityState={{ disabled }}>
       <Text
         style={[styles.title, textColor !== undefined && { color: textColor }]}>
         {title}
@@ -41,6 +46,9 @@ const styles = StyleSheet.create({
   },
   pressed: {
     opacity: 0.8,
+  },
+  disabled: {
+    opacity: 0.4,
   },
   title: {
     ...text.header,

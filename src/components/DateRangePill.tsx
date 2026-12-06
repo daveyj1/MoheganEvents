@@ -1,7 +1,7 @@
 import { Pressable, StyleSheet, Text } from "react-native";
 import { Ionicons } from "@expo/vector-icons";
 import { colors, text } from "@/constants/theme";
-import { formatShortDate } from "@/utils/formatDate";
+import { formatDateRange } from "@/utils/formatDate";
 
 type DateRangePillProps = {
   startDate: string;
@@ -14,10 +14,7 @@ export function DateRangePill({
   endDate,
   onClear,
 }: DateRangePillProps) {
-  const label =
-    endDate === null || endDate === startDate
-      ? formatShortDate(startDate)
-      : `${formatShortDate(startDate)} – ${formatShortDate(endDate)}`;
+  const label = formatDateRange(startDate, endDate);
 
   return (
     <Pressable
