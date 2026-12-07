@@ -4,6 +4,8 @@ A React Native showcase app built with [Expo](https://expo.dev) (SDK 58, TypeScr
 
 The event data comes from a local snapshot (`events.json`) that mirrors the response of the Mohegan Sun website's event search API.
 
+> **Disclaimer:** This is an unofficial portfolio demo. It is not affiliated with, endorsed by, or sponsored by Mohegan Sun or the Mohegan Tribal Gaming Authority. The Mohegan Sun name, logo, event information, and images belong to their respective owners and are used for demonstration only. Ticket purchases in the app are simulated: no payments are made and no real tickets are issued.
+
 ## Features
 
 - **Events tab:** a two-column grid of events with search, lazy loading (20 at a time), and an empty state.

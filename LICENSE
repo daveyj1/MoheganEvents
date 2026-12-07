@@ -1,6 +1,6 @@
 The MIT License (MIT)
 
-Copyright (c) 2015-present 650 Industries, Inc. (aka Expo)
+Copyright (c) 2026 Joe Davey
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+This license covers only the source code written for this project. It does not
+cover Mohegan Sun's name, logo, or other trademarks, or the event data, text,
+and images that come from the Mohegan Sun website (including
+assets/Logo-Mohegan_Sun-185x100.png, events.json, and descriptions.json). Those
+belong to their respective owners and are included for demonstration only.
