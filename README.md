@@ -126,3 +126,29 @@ eas.json                      EAS Build / Update settings
 - **"Project is incompatible with this version of Expo Go":** update Expo Go from the store.
 - **QR code won't connect:** use `npm run tunnel`.
 - **Old version showing:** shake the phone and tap **Reload**, or run `npx expo start --clear`.
+
+## Splash Screen
+
+https://github.com/user-attachments/assets/ed31bdbd-4472-4363-9bc8-165cb5645599
+
+## Event Filtering
+
+https://github.com/user-attachments/assets/d5d88192-a45d-4254-b2e6-6ca49b1354db
+
+## Event Details
+
+https://github.com/user-attachments/assets/0dbc60a4-795b-402b-9230-a521ddcccca5
+
+## My Tickets
+
+https://github.com/user-attachments/assets/1e15dfb5-ad14-4e96-aa12-d80284fd0c47
+
+
+
+
+
+
+
+
+
+
