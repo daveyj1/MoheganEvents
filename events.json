@@ -1,842 +1,6 @@
 {
-  "searchEndDate": "2028-01-08",
+  "searchEndDate": "2028-01-09",
   "events": [
-    {
-      "id": "de45549198f79936335707cced3b92f0",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/triple-status-points-1205.html",
-      "artist": "Triple Status Points",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/TSP/carousel-tsp-dark-green-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:promotions/triple-status-points",
-          "value": "Triple Status Points"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/TSP/thumbnail-tsp-120526-480x289.jpg",
-      "title": "Triple Status Points",
-      "startDate": "2026-12-05T06:00:00",
-      "endDate": "2026-12-05T23:45:00",
-      "allDayEvent": false,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/triple-status-points-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "c2106ac5e85d8d0357df7d81c2d66983",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/the-legend-of-the-titanic-saturdays.html",
-      "artist": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:venue/titanic",
-          "value": "The Legend of the Titanic"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/family",
-          "value": "Family"
-        }
-      ],
-      "category": "Family",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
-      "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-11-21T12:00:00",
-      "endDate": "2026-11-21T22:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "The Legend of the Titanic",
-      "locationURL": "/content/mohegansun/en/poi/venues/legend-of-the-titanic.html",
-      "url": "/poi/venues/legend-of-the-titanic.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "d9f949a27caf74ac8e8063e5ac781e57",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/psychic-medium-patricia-griffin-1205.html",
-      "artist": "Psychic Medium Patricia Griffin",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Psychic_Medium/patricia-griffin-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:venue/comix-comedy-club",
-          "value": "Comix Comedy Club"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/comedy",
-          "value": "Comedy"
-        }
-      ],
-      "category": "Comedy",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Psychic_Medium/patricia-griffin-480x289.jpg",
-      "title": "Psychic Medium Patricia Griffin",
-      "startDate": "2026-12-05T16:00:00",
-      "endDate": "2026-12-05T17:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Comix Comedy Club",
-      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
-      "url": "/events-and-promotions/schedule-of-events/_comix-comedy-club/psychic-medium-patricia-griffin-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "ca8ad095432b339f686472de5094996c",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_novelle/alex-minasian-1205.html",
-      "artist": "Alex Minasian",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Novelle/Soulful_Sips_and_Sounds/Carousel-novelle-Soulful_Sips_and_Sounds-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/jazz",
-          "value": "Jazz"
-        },
-        {
-          "key": "mohegansun:venue/novelle",
-          "value": "novelle"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Jazz",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Novelle/Soulful_Sips_and_Sounds/Thumbnail-novelle-Soulful_Sips_and_Sounds-480x289.jpg",
-      "title": "Alex Minasian",
-      "startDate": "2026-12-05T17:30:00",
-      "endDate": "2026-12-05T20:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "novelle",
-      "locationURL": "/content/mohegansun/en/poi/dining/novelle.html",
-      "url": "/events-and-promotions/schedule-of-events/_novelle/alex-minasian-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "580f5c175cf37babb7fa2bdda799cfcb",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_cabaret/nut-cracked-1205.html",
-      "artist": "Nut/Cracked",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/cabaret/m-p/nut-cracked/carousel-the-cab-nut-cracked-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/comedy",
-          "value": "Comedy"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/holiday",
-          "value": "Holiday"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:venue/the-cabaret-theatre",
-          "value": "The Cabaret Theatre"
-        }
-      ],
-      "category": "Comedy",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/cabaret/m-p/nut-cracked/thumbnail-the-cab-nut-cracked-480x289.jpg",
-      "title": "Nut/Cracked",
-      "startDate": "2026-12-05T19:00:00",
-      "endDate": "2026-12-05T22:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "The Cabaret Theatre",
-      "locationURL": "/content/mohegansun/en/poi/venues/the-cabaret-theatre.html",
-      "url": "/events-and-promotions/schedule-of-events/_cabaret/nut-cracked-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": [
-        {
-          "propertyId": "mohegansun",
-          "groupType": "EV",
-          "groupCode": "ECC5SK",
-          "functionId": "2"
-        }
-      ]
-    },
-    {
-      "id": "d76862279eb6941472ea5d34ba2af7de",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/chubby-checker-1205.html",
-      "artist": "Chubby Checker",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:venue/wolf-den",
-          "value": "Wolf Den"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/rock",
-          "value": "Rock"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/oldies",
-          "value": "Oldies"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Rock",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "Chubby Checker",
-      "startDate": "2026-12-05T20:00:00",
-      "endDate": "2026-12-05T22:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Wolf Den",
-      "locationURL": "/content/mohegansun/en/poi/venues/wolf-den.html",
-      "url": "/events-and-promotions/schedule-of-events/_wolf_den/chubby-checker-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "dafca9c279bb1680d3f89e19c3a0549b",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/megan-moroney-1205.html",
-      "artist": "Megan Moroney",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Entertainers/M-P/megan-maroney/carousel-megan-moroney-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/country",
-          "value": "Country"
-        },
-        {
-          "key": "mohegansun:venue/mohegan-sun-arena",
-          "value": "Mohegan Sun Arena"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        },
-        {
-          "key": "mohegansun:displayarea/carousal",
-          "value": "Carousal"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/pop",
-          "value": "Pop"
-        }
-      ],
-      "category": "Country",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Entertainers/M-P/megan-maroney/thumbnail-megan-moroney-480x289.jpg",
-      "title": "Megan Moroney",
-      "startDate": "2026-12-05T20:00:00",
-      "endDate": "2026-12-05T23:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Mohegan Sun Arena",
-      "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-arena.html",
-      "url": "/events-and-promotions/schedule-of-events/_arena/megan-moroney-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": [
-        {
-          "propertyId": "mohegansun",
-          "groupType": "EV",
-          "groupCode": "EAC5SL",
-          "functionId": "4"
-        }
-      ]
-    },
-    {
-      "id": "6ed93a28a44f67729add21a65f6b4268",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
-      "artist": "Vista Lounge Dance Party",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Vista/Carousel-Vista_DJ_Generic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:venue/vista-lounge",
-          "value": "VISTA Lounge"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Nightlife",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Vista/Thumbnail-Vista_DJ_Generic-480x289.jpg",
-      "title": "Vista Lounge Dance Party",
-      "startDate": "2026-08-01T21:00:00",
-      "endDate": "2026-08-01T23:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "VISTA Lounge",
-      "locationURL": "/content/mohegansun/en/poi/dining/vista-lounge.html",
-      "url": "/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "ed5e6fc4fc229a3253a0074b5d6cda88",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_avalon/nightlife-vice-night-1205.html",
-      "artist": "Vice Night",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/carousel-avalon-ViceNight-1440x500.png",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/dance",
-          "value": "Dance"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/latin",
-          "value": "Latin"
-        },
-        {
-          "key": "mohegansun:venue/avalon",
-          "value": "Avalon Nightclub"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/pop",
-          "value": "Pop"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/rap",
-          "value": "Rap"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "category": "Dance",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/thumbnail-avalon-ViceNight-480x290.png",
-      "title": "Vice Night at Avalon Nightclub",
-      "startDate": "2026-12-05T21:00:00",
-      "endDate": "2026-12-05T23:45:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Avalon Nightclub",
-      "locationURL": "/content/mohegansun/en/poi/dining/avalon.html",
-      "url": "/events-and-promotions/schedule-of-events/_avalon/nightlife-vice-night-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "4bb3fa4032dec6b52ec024c2af6ca170",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_novelle/scott-gordly-1205.html",
-      "artist": "Scott Gordly Funk",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Novelle/Soulful_Sips_and_Sounds/Carousel-novelle-Soulful_Sips_and_Sounds-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/jazz",
-          "value": "Jazz"
-        },
-        {
-          "key": "mohegansun:venue/novelle",
-          "value": "novelle"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Jazz",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Novelle/Soulful_Sips_and_Sounds/Thumbnail-novelle-Soulful_Sips_and_Sounds-480x289.jpg",
-      "title": "Scott Gordly Funk",
-      "startDate": "2026-12-05T21:00:00",
-      "endDate": "2026-12-05T23:59:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "novelle",
-      "locationURL": "/content/mohegansun/en/poi/dining/novelle.html",
-      "url": "/events-and-promotions/schedule-of-events/_novelle/scott-gordly-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "c4d85c8d31c8d6f8c7b450a3951d3f70",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-thirty-6-red-1205.html",
-      "artist": "Thirty 6 Red",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Roadhouse/LiveMusic/Header-Roadhouse-Saturday-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:venue/comix-craft-beer",
-          "value": "Comix Roadhouse"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/country",
-          "value": "Country"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/rock",
-          "value": "Rock"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/pop",
-          "value": "Pop"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Country",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Roadhouse/LiveMusic/Thumbnail-Roadhouse-Saturday-480x289.jpg",
-      "title": "Thirty 6 Red",
-      "startDate": "2026-12-05T21:15:00",
-      "endDate": "2026-12-05T23:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Comix Roadhouse",
-      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
-      "url": "/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-thirty-6-red-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "697d2933b365e04dcab74fea6c4a4901",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/royal-blush-1205.html",
-      "artist": "Royal Blush: A Drag Competition",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2026/10/royal-blush-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/comedy",
-          "value": "Comedy"
-        },
-        {
-          "key": "mohegansun:venue/comix-comedy-club",
-          "value": "Comix Comedy Club"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Comedy",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2026/10/royal-blush-480x289.jpg",
-      "title": "Royal Blush: A Drag Competition",
-      "startDate": "2026-12-05T22:00:00",
-      "endDate": "2026-12-05T23:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Comix Comedy Club",
-      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
-      "url": "/events-and-promotions/schedule-of-events/_comix-comedy-club/royal-blush-1205.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "83654190a3ec72c110c850588a99fab1",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_lansdowne/karaoke-party.html",
-      "artist": "Karaoke Party at The Lansdowne Pub",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/lansdowne-karaoke/Carousel_Lansdowne-Karaoke_1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:venue/the-lansdowne-pub",
-          "value": "The Lansdowne Pub"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/lansdowne-karaoke/THumbnail_Lansdowne-Karaoke_480x289.jpg",
-      "title": "Karaoke Party at The Lansdowne Pub",
-      "startDate": "2026-08-22T22:00:00",
-      "endDate": "2026-08-22T23:45:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "The Lansdowne Pub",
-      "locationURL": "/content/mohegansun/en/poi/dining/the-lansdowne-irish-pub-and-music-house.html",
-      "url": "/events-and-promotions/schedule-of-events/_lansdowne/karaoke-party.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "b1d523296cf3c7d5a04aca8bfc4025b9",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/military-discounts.html",
-      "artist": "Military Discounts",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/Vets_Rock/Carousel-Veterans_Day_Specials-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/Military_Discount/Thumbnail-Military_Discount-480x289.jpg",
-      "title": "Military Discounts",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2025-01-01T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/military-discounts.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "c3978db4abcec18f1e6525920d543d4b",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/status-points-online.html",
-      "artist": "Online Gaming - Earn Status Points Online",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-status-points-online-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-status-point-online-promo-480x289.jpg",
-      "title": "Online Gaming - Status Points",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2025-06-11T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/status-points-online.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "38343283bd42a46c2c673cc357401318",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/refer-a-friend.html",
-      "artist": "Online Gaming - Refer A Friend",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-refer-a-friend-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-refer-a-friend-promo-480x289.jpg",
-      "title": "Online Gaming - Refer A Friend",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2025-03-06T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/refer-a-friend.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "41c9ac4f771216d0e90fd3375c301e73",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/daily-jackpot.html",
-      "artist": "Online Gaming - Daily Jackpot",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-daily-jackpot-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/2025/daily-jackpot/thumbnail-daily-jackpot-promo-480x289.jpg",
-      "title": "Online Gaming - Daily Jackpot",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2025-06-11T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/daily-jackpot.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "2c9ee7e38f28af185c2ff01246f21cf2",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/welcome_offer.html",
-      "artist": "Online Gaming - Welcome Offer",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-welcome-offer-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-welcome-offer-promo-480x289.jpg",
-      "title": "Online Gaming - Welcome Offer",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2026-08-19T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/welcome_offer.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Aug 18, 2027",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "ee83b7950412af80865eeb190dfd2b50",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/full-court-fan-experience.html",
-      "artist": "Full Court Fan Experience",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/carousel-full-court-fan-experience-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:promotions/kiosk-promotion",
-          "value": "Kiosk Promotion"
-        },
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/daily",
-          "value": "Daily"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/thumbnail-full-court-fan-experience-480x289.jpg",
-      "title": "Full Court Fan Experience",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2026-09-04T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/full-court-fan-experience.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 11, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "b3d54f098341653ce73913e3d1952382",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
-      "artist": "$75,000 Jackpot Celebration",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/carousel-75k-jackpot-celebration-1226-0327-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:promotions/daily",
-          "value": "Daily"
-        },
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/thumbnail-75k-jackpot-celebration-1226-0327-480x289.jpg",
-      "title": "$75,000 Jackpot Celebration",
-      "startDate": "2026-12-05T00:00:00",
-      "endDate": "2026-12-05T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Mar 6, 2027",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "876a622adfd457c620fdc2acd907f21f",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/the-legend-of-the-titanic-sundays.html",
-      "artist": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:venue/titanic",
-          "value": "The Legend of the Titanic"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/family",
-          "value": "Family"
-        }
-      ],
-      "category": "Family",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
-      "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-11-22T12:00:00",
-      "endDate": "2026-11-22T20:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "The Legend of the Titanic",
-      "locationURL": "/content/mohegansun/en/poi/venues/legend-of-the-titanic.html",
-      "url": "/poi/venues/legend-of-the-titanic.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
     {
       "id": "77b7833e0d82b89481c5ef98d74852b2",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/sunday-sweepstakes-game-on.html",
@@ -865,245 +29,6 @@
       "location": "Game On",
       "locationURL": "/content/mohegansun/en/poi/dining/game-on.html",
       "url": "/events-and-promotions/schedule-of-events/sunday-sweepstakes-game-on.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "d1303388564e21c71371509ea5dad688",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_lansdowne/live-music-sundays.html",
-      "artist": "Live Music Sundays",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Lansdowne/carousel-lansdowne-live-music-sundays-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:venue/the-lansdowne-pub",
-          "value": "The Lansdowne Pub"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Lansdowne/Thumbnail-lansdowne-live-music-sundays-480x289.jpg",
-      "title": "Live Music Sundays at The Lansdowne Pub",
-      "startDate": "2026-08-23T13:00:00",
-      "endDate": "2026-08-23T16:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "The Lansdowne Pub",
-      "locationURL": "/content/mohegansun/en/poi/dining/the-lansdowne-irish-pub-and-music-house.html",
-      "url": "/events-and-promotions/schedule-of-events/_lansdowne/live-music-sundays.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "6506fecdd8ac9fd1223fe3bde3ae49c2",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-acoustic-sundays.html",
-      "artist": "Acoustic Sundays",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/acoustic-sundays/Carousel-Comix-Acoustic-Sundays-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:venue/comix-craft-beer",
-          "value": "Comix Roadhouse"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/folk",
-          "value": "Folk"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/blues",
-          "value": "Blues"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/jazz",
-          "value": "Jazz"
-        },
-        {
-          "key": "mohegansun:displayarea/carousal",
-          "value": "Carousal"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "category": "Folk",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/acoustic-sundays/Thumbnail-Comix-Acoustic-Sundays-480x289.jpg",
-      "title": "Acoustic Sundays",
-      "startDate": "2026-08-09T16:30:00",
-      "endDate": "2026-08-09T19:30:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Comix Roadhouse",
-      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
-      "url": "/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-acoustic-sundays.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "e7bd88e1b75f66f06c0994655e8cbbe8",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-sunday-december.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:venue/comix-comedy-club",
-          "value": "Comix Comedy Club"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/comedy",
-          "value": "Comedy"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "category": "Comedy",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
-      "startDate": "2026-12-06T17:00:00",
-      "endDate": "2026-12-06T18:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Comix Comedy Club",
-      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
-      "url": "/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-sunday-december.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "bc23412a0aa94528a45738e8858529af",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_novelle/tim-weisman-1206.html",
-      "artist": "Tim Weisman",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Novelle/Soulful_Sips_and_Sounds/Carousel-novelle-Soulful_Sips_and_Sounds-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/jazz",
-          "value": "Jazz"
-        },
-        {
-          "key": "mohegansun:venue/novelle",
-          "value": "novelle"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Jazz",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Novelle/Soulful_Sips_and_Sounds/Thumbnail-novelle-Soulful_Sips_and_Sounds-480x289.jpg",
-      "title": "Tim Weisman",
-      "startDate": "2026-12-06T17:30:00",
-      "endDate": "2026-12-06T20:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "novelle",
-      "locationURL": "/content/mohegansun/en/poi/dining/novelle.html",
-      "url": "/events-and-promotions/schedule-of-events/_novelle/tim-weisman-1206.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "5da61097b6b618975d52a242587f261e",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/silly-sunday-1206.html",
-      "artist": "Silly Sunday: Doug Key",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Silly-Sunday/Header-Comix-Silly_Sunday-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/comedy",
-          "value": "Comedy"
-        },
-        {
-          "key": "mohegansun:venue/comix-comedy-club",
-          "value": "Comix Comedy Club"
-        }
-      ],
-      "category": "Comedy",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Silly-Sunday/Thumbnail-Comix-Silly_Sunday_Counter_Weight-480x289.jpg",
-      "title": "Silly Sunday: Doug Key",
-      "startDate": "2026-12-06T19:00:00",
-      "endDate": "2026-12-06T20:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Comix Comedy Club",
-      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
-      "url": "/events-and-promotions/schedule-of-events/_comix-comedy-club/silly-sunday-1206.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "88b1f71043fad0cf0e54c6f86264e1ee",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/plain-jane-1206.html",
-      "artist": "Plain Jane",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/rock",
-          "value": "Rock"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:venue/wolf-den",
-          "value": "Wolf Den"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Rock",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "Plain Jane",
-      "startDate": "2026-12-06T19:00:00",
-      "endDate": "2026-12-06T22:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Wolf Den",
-      "locationURL": "/content/mohegansun/en/poi/venues/wolf-den.html",
-      "url": "/events-and-promotions/schedule-of-events/_wolf_den/plain-jane-1206.html",
       "ongoing": false,
       "redeemed": false,
       "invitedEventIds": []
@@ -1166,6 +91,292 @@
           "functionId": "4"
         }
       ]
+    },
+    {
+      "id": "6ed93a28a44f67729add21a65f6b4268",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
+      "artist": "Vista Lounge Dance Party",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Nightlife/Vista/Carousel-Vista_DJ_Generic-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        },
+        {
+          "key": "mohegansun:venue/vista-lounge",
+          "value": "VISTA Lounge"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/nightlife",
+          "value": "Nightlife"
+        }
+      ],
+      "category": "Nightlife",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Vista/Thumbnail-Vista_DJ_Generic-480x289.jpg",
+      "title": "Vista Lounge Dance Party",
+      "startDate": "2026-08-01T21:00:00",
+      "endDate": "2026-08-01T23:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "VISTA Lounge",
+      "locationURL": "/content/mohegansun/en/poi/dining/vista-lounge.html",
+      "url": "/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "b1d523296cf3c7d5a04aca8bfc4025b9",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/military-discounts.html",
+      "artist": "Military Discounts",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/Vets_Rock/Carousel-Veterans_Day_Specials-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:promotions",
+          "value": "Promotions"
+        },
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/Military_Discount/Thumbnail-Military_Discount-480x289.jpg",
+      "title": "Military Discounts",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2025-01-01T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Promo",
+      "displayType": "Promo",
+      "url": "/events-and-promotions/promotions/military-discounts.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "c3978db4abcec18f1e6525920d543d4b",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/status-points-online.html",
+      "artist": "Online Gaming - Earn Status Points Online",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-status-points-online-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-status-point-online-promo-480x289.jpg",
+      "title": "Online Gaming - Status Points",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2025-06-11T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/status-points-online.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "38343283bd42a46c2c673cc357401318",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/refer-a-friend.html",
+      "artist": "Online Gaming - Refer A Friend",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-refer-a-friend-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-refer-a-friend-promo-480x289.jpg",
+      "title": "Online Gaming - Refer A Friend",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2025-03-06T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/refer-a-friend.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "41c9ac4f771216d0e90fd3375c301e73",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/daily-jackpot.html",
+      "artist": "Online Gaming - Daily Jackpot",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-daily-jackpot-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/2025/daily-jackpot/thumbnail-daily-jackpot-promo-480x289.jpg",
+      "title": "Online Gaming - Daily Jackpot",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2025-06-11T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/daily-jackpot.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "2c9ee7e38f28af185c2ff01246f21cf2",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/welcome_offer.html",
+      "artist": "Online Gaming - Welcome Offer",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-welcome-offer-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-welcome-offer-promo-480x289.jpg",
+      "title": "Online Gaming - Welcome Offer",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2026-08-19T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/welcome_offer.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Aug 18, 2027",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "ee83b7950412af80865eeb190dfd2b50",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/full-court-fan-experience.html",
+      "artist": "Full Court Fan Experience",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/carousel-full-court-fan-experience-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        },
+        {
+          "key": "mohegansun:displayarea/utility",
+          "value": "Utility"
+        },
+        {
+          "key": "mohegansun:promotions/kiosk-promotion",
+          "value": "Kiosk Promotion"
+        },
+        {
+          "key": "mohegansun:promotions",
+          "value": "Promotions"
+        },
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/daily",
+          "value": "Daily"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/thumbnail-full-court-fan-experience-480x289.jpg",
+      "title": "Full Court Fan Experience",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2026-09-04T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Promo",
+      "displayType": "Promo",
+      "url": "/events-and-promotions/promotions/full-court-fan-experience.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 11, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "b3d54f098341653ce73913e3d1952382",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
+      "artist": "$75,000 Jackpot Celebration",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/carousel-75k-jackpot-celebration-1226-0327-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:promotions",
+          "value": "Promotions"
+        },
+        {
+          "key": "mohegansun:promotions/daily",
+          "value": "Daily"
+        },
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/thumbnail-75k-jackpot-celebration-1226-0327-480x289.jpg",
+      "title": "$75,000 Jackpot Celebration",
+      "startDate": "2026-12-06T00:00:00",
+      "endDate": "2026-12-05T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Promo",
+      "displayType": "Promo",
+      "url": "/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Mar 6, 2027",
+      "redeemed": false,
+      "invitedEventIds": []
     },
     {
       "id": "a7643e5b110645cef6f7d4bd7f63cce9",
@@ -1354,7 +565,7 @@
     {
       "id": "2fe2966185dd71761b8039b3618a7423",
       "path": "/content/mohegansun/en/events-and-promotions/promotions/10k-santa-sweepstakes-1209.html",
-      "artist": "Mohegan Sun\u0027s $10,000 Santa Sweepstakes",
+      "artist": "Mohegan Sun's $10,000 Santa Sweepstakes",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/2026/10k-santa-sweepstakes/carousel-10k-santa-sweepstakes-1440x500.jpg",
       "cqTags": [
@@ -1373,7 +584,7 @@
       ],
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/2026/10k-santa-sweepstakes/thumbnail-10k-santa-sweepstakes-480x289.jpg",
-      "title": "Mohegan Sun\u0027s $10,000 Santa Sweepstakes",
+      "title": "Mohegan Sun's $10,000 Santa Sweepstakes",
       "startDate": "2026-12-09T10:00:00",
       "endDate": "2026-12-09T19:00:00",
       "allDayEvent": false,
@@ -1511,7 +722,7 @@
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
       "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-12-05T00:00:00",
+      "startDate": "2026-12-06T00:00:00",
       "endDate": "2026-11-26T00:00:00",
       "allDayEvent": true,
       "dropdown": "Event",
@@ -1526,7 +737,7 @@
     {
       "id": "bda600291fd2e8864b8bfa5cd3510137",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-thursday-december.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
+      "artist": "Spinnato's Comedy Magic",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
       "cqTags": [
@@ -1546,7 +757,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
+      "title": "Spinnato's Comedy Magic",
       "startDate": "2026-12-10T17:00:00",
       "endDate": "2026-12-10T18:00:00",
       "allDayEvent": false,
@@ -1922,7 +1133,7 @@
     {
       "id": "18255fa438ba595764998c7cd26fe30d",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-friday-december.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
+      "artist": "Spinnato's Comedy Magic",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
       "cqTags": [
@@ -1942,7 +1153,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
+      "title": "Spinnato's Comedy Magic",
       "startDate": "2026-12-04T18:00:00",
       "endDate": "2026-12-04T19:00:00",
       "allDayEvent": false,
@@ -2019,7 +1230,7 @@
     {
       "id": "db3911e707540900e4b1867f301a3ea9",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/blood-sweat-tears-1211.html",
-      "artist": "Blood, Sweat \u0026 Tears",
+      "artist": "Blood, Sweat & Tears",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
       "cqTags": [
@@ -2051,7 +1262,7 @@
       "category": "Nightlife",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "Blood, Sweat \u0026 Tears",
+      "title": "Blood, Sweat & Tears",
       "startDate": "2026-12-11T20:00:00",
       "endDate": "2026-12-11T22:00:00",
       "allDayEvent": false,
@@ -2138,7 +1349,7 @@
     {
       "id": "51a4c2c31525e93d603ec8e420d454e2",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-roc-kin-on-1211.html",
-      "artist": "Roc-Kin\u0027-On",
+      "artist": "Roc-Kin'-On",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Roadhouse/LiveMusic/Header-Roadhouse-Friday-1440x500.jpg",
       "cqTags": [
@@ -2170,7 +1381,7 @@
       "category": "Country",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/Roadhouse/LiveMusic/Thumbnail-Roadhouse-Friday-480x289.jpg",
-      "title": "Roc-Kin\u0027-On",
+      "title": "Roc-Kin'-On",
       "startDate": "2026-12-11T21:15:00",
       "endDate": "2026-12-11T23:59:00",
       "allDayEvent": false,
@@ -2224,9 +1435,41 @@
       "invitedEventIds": []
     },
     {
+      "id": "c2106ac5e85d8d0357df7d81c2d66983",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/the-legend-of-the-titanic-saturdays.html",
+      "artist": "The Legend of the Titanic: The Ultimate Immersive Experience",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:venue/titanic",
+          "value": "The Legend of the Titanic"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/family",
+          "value": "Family"
+        }
+      ],
+      "category": "Family",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
+      "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
+      "startDate": "2026-11-21T12:00:00",
+      "endDate": "2026-11-21T22:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "The Legend of the Titanic",
+      "locationURL": "/content/mohegansun/en/poi/venues/legend-of-the-titanic.html",
+      "url": "/poi/venues/legend-of-the-titanic.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
       "id": "8c02794be7a08767da1fe83e03ae3bea",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-saturday-december.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
+      "artist": "Spinnato's Comedy Magic",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
       "cqTags": [
@@ -2246,7 +1489,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
+      "title": "Spinnato's Comedy Magic",
       "startDate": "2026-12-12T16:00:00",
       "endDate": "2026-12-12T17:00:00",
       "allDayEvent": false,
@@ -2577,9 +1820,44 @@
       "invitedEventIds": []
     },
     {
+      "id": "83654190a3ec72c110c850588a99fab1",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_lansdowne/karaoke-party.html",
+      "artist": "Karaoke Party at The Lansdowne Pub",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/lansdowne-karaoke/Carousel_Lansdowne-Karaoke_1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/utility",
+          "value": "Utility"
+        },
+        {
+          "key": "mohegansun:venue/the-lansdowne-pub",
+          "value": "The Lansdowne Pub"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/lansdowne-karaoke/THumbnail_Lansdowne-Karaoke_480x289.jpg",
+      "title": "Karaoke Party at The Lansdowne Pub",
+      "startDate": "2026-08-22T22:00:00",
+      "endDate": "2026-08-22T23:45:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "The Lansdowne Pub",
+      "locationURL": "/content/mohegansun/en/poi/dining/the-lansdowne-irish-pub-and-music-house.html",
+      "url": "/events-and-promotions/schedule-of-events/_lansdowne/karaoke-party.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
       "id": "8e1f7005724bdcce9f67305eedee5ca5",
       "path": "/content/mohegansun/en/events-and-promotions/promotions/10k-slot-tournament-1213.html",
-      "artist": "Mohegan Sun\u0027s $10,000 TournXtreme Slot Tournament",
+      "artist": "Mohegan Sun's $10,000 TournXtreme Slot Tournament",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/2026/10k-slot-tournxtreme/carousel-10k-slot-tournxtreme-1440x500.jpg",
       "cqTags": [
@@ -2602,13 +1880,76 @@
       ],
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/2026/10k-slot-tournxtreme/thumbnail-10k-slot-tournxtreme-480x289.jpg",
-      "title": "Mohegan Sun\u0027s $10,000 TournXtreme Slot Tournament",
+      "title": "Mohegan Sun's $10,000 TournXtreme Slot Tournament",
       "startDate": "2026-12-13T06:00:00",
       "endDate": "2026-12-13T15:00:00",
       "allDayEvent": false,
       "dropdown": "Promo",
       "displayType": "Promo",
       "url": "/events-and-promotions/promotions/10k-slot-tournament-1213.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "876a622adfd457c620fdc2acd907f21f",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/the-legend-of-the-titanic-sundays.html",
+      "artist": "The Legend of the Titanic: The Ultimate Immersive Experience",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:venue/titanic",
+          "value": "The Legend of the Titanic"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/family",
+          "value": "Family"
+        }
+      ],
+      "category": "Family",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
+      "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
+      "startDate": "2026-11-22T12:00:00",
+      "endDate": "2026-11-22T20:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "The Legend of the Titanic",
+      "locationURL": "/content/mohegansun/en/poi/venues/legend-of-the-titanic.html",
+      "url": "/poi/venues/legend-of-the-titanic.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "d1303388564e21c71371509ea5dad688",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_lansdowne/live-music-sundays.html",
+      "artist": "Live Music Sundays",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Nightlife/Lansdowne/carousel-lansdowne-live-music-sundays-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:venue/the-lansdowne-pub",
+          "value": "The Lansdowne Pub"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Lansdowne/Thumbnail-lansdowne-live-music-sundays-480x289.jpg",
+      "title": "Live Music Sundays at The Lansdowne Pub",
+      "startDate": "2026-08-23T13:00:00",
+      "endDate": "2026-08-23T16:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "The Lansdowne Pub",
+      "locationURL": "/content/mohegansun/en/poi/dining/the-lansdowne-irish-pub-and-music-house.html",
+      "url": "/events-and-promotions/schedule-of-events/_lansdowne/live-music-sundays.html",
       "ongoing": false,
       "redeemed": false,
       "invitedEventIds": []
@@ -2673,6 +2014,94 @@
           "functionId": "6"
         }
       ]
+    },
+    {
+      "id": "6506fecdd8ac9fd1223fe3bde3ae49c2",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-acoustic-sundays.html",
+      "artist": "Acoustic Sundays",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/acoustic-sundays/Carousel-Comix-Acoustic-Sundays-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:venue/comix-craft-beer",
+          "value": "Comix Roadhouse"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/folk",
+          "value": "Folk"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/blues",
+          "value": "Blues"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/jazz",
+          "value": "Jazz"
+        },
+        {
+          "key": "mohegansun:displayarea/carousal",
+          "value": "Carousal"
+        },
+        {
+          "key": "mohegansun:displayarea/utility",
+          "value": "Utility"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "category": "Folk",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/Events/acoustic-sundays/Thumbnail-Comix-Acoustic-Sundays-480x289.jpg",
+      "title": "Acoustic Sundays",
+      "startDate": "2026-08-09T16:30:00",
+      "endDate": "2026-08-09T19:30:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "Comix Roadhouse",
+      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
+      "url": "/events-and-promotions/schedule-of-events/_Comix-roadhouse-events/rh-acoustic-sundays.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "e7bd88e1b75f66f06c0994655e8cbbe8",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-sunday-december.html",
+      "artist": "Spinnato's Comedy Magic",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:venue/comix-comedy-club",
+          "value": "Comix Comedy Club"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "category": "Comedy",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
+      "title": "Spinnato's Comedy Magic",
+      "startDate": "2026-12-06T17:00:00",
+      "endDate": "2026-12-06T18:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "Comix Comedy Club",
+      "locationURL": "/content/mohegansun/en/poi/dining/comix-roadhouse.html",
+      "url": "/events-and-promotions/schedule-of-events/_comix-comedy-club/spinnato-comedy-magic-sunday-december.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
     },
     {
       "id": "87eb92215833821e658603cb2bca996d",
@@ -2912,7 +2341,7 @@
     {
       "id": "48e971efabc5b8588723186dcb5f1974",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/the-60s-explosion-show-1217.html",
-      "artist": "The 60\u0027s Explosion Show",
+      "artist": "The 60's Explosion Show",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
       "cqTags": [
@@ -2944,7 +2373,7 @@
       "category": "Rock",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "The 60\u0027s Explosion Show",
+      "title": "The 60's Explosion Show",
       "startDate": "2026-12-17T20:00:00",
       "endDate": "2026-12-17T22:00:00",
       "allDayEvent": false,
@@ -3040,7 +2469,7 @@
     {
       "id": "d17c397899bb1f1777aedf3f7e0cab63",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/big-bad-voodoo-daddy-1218.html",
-      "artist": "Big Bad Voodoo Daddy\u0027s Wild \u0026 Swingin\u0027 Holiday Party",
+      "artist": "Big Bad Voodoo Daddy's Wild & Swingin' Holiday Party",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
       "cqTags": [
@@ -3076,7 +2505,7 @@
       "category": "Holiday",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "Big Bad Voodoo Daddy\u0027s Wild \u0026 Swingin\u0027 Holiday Party",
+      "title": "Big Bad Voodoo Daddy's Wild & Swingin' Holiday Party",
       "startDate": "2026-12-18T20:00:00",
       "endDate": "2026-12-18T22:00:00",
       "allDayEvent": false,
@@ -3224,7 +2653,7 @@
     {
       "id": "ae3236bdf2d5afbdbfa95161a92a069e",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/jon-kondelik-naughty-games-1218.html",
-      "artist": "Jon Kondelik \u0026 His Naughty Games",
+      "artist": "Jon Kondelik & His Naughty Games",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2026/10/adult-bingo-1440x500.jpg",
       "cqTags": [
@@ -3244,7 +2673,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2026/10/adult-bingo-480x289.jpg",
-      "title": "Jon Kondelik \u0026 His Naughty Games",
+      "title": "Jon Kondelik & His Naughty Games",
       "startDate": "2026-12-18T22:00:00",
       "endDate": "2026-12-18T23:00:00",
       "allDayEvent": false,
@@ -3340,7 +2769,7 @@
     {
       "id": "ddfeba8239bdfdede17b694d32cf6902",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/big-bad-voodoo-daddy-1219.html",
-      "artist": "Big Bad Voodoo Daddy\u0027s Wild \u0026 Swingin\u0027 Holiday Party",
+      "artist": "Big Bad Voodoo Daddy's Wild & Swingin' Holiday Party",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
       "cqTags": [
@@ -3376,7 +2805,7 @@
       "category": "Rock",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "Big Bad Voodoo Daddy\u0027s Wild \u0026 Swingin\u0027 Holiday Party",
+      "title": "Big Bad Voodoo Daddy's Wild & Swingin' Holiday Party",
       "startDate": "2026-12-19T20:00:00",
       "endDate": "2026-12-19T22:00:00",
       "allDayEvent": false,
@@ -4089,7 +3518,7 @@
     {
       "id": "a98457ae287b53793ba4886cbc3545a0",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/christmas-with-the-nelsons-1227.html",
-      "artist": "Christmas with the Nelsons Starring Matthew \u0026 Gunnar Nelson",
+      "artist": "Christmas with the Nelsons Starring Matthew & Gunnar Nelson",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
       "cqTags": [
@@ -4137,7 +3566,7 @@
     {
       "id": "8a53821d003b7ca99ac3dce9dc7e68ce",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/nye-game-on-1231.html",
-      "artist": "New Year\u0027s Eve at Game On",
+      "artist": "New Year's Eve at Game On",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/carousel-game-on-nye-2027-1440x500.jpg",
       "cqTags": [
@@ -4169,7 +3598,7 @@
       "category": "NYE",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/thumbnail-game-on-nye-2027-480x289.png",
-      "title": "New Year\u0027s Eve at Game On",
+      "title": "New Year's Eve at Game On",
       "startDate": "2026-12-31T15:00:00",
       "endDate": "2026-12-31T23:45:00",
       "allDayEvent": false,
@@ -4185,7 +3614,7 @@
     {
       "id": "1b6011d85f2b48fcb1732c73d0009f6f",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/nye-spinnato-comedy-magic-1231.html",
-      "artist": "Spinnato\u0027s Comedy Magic: New Years Eve Edition",
+      "artist": "Spinnato's Comedy Magic: New Years Eve Edition",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/carousel-comix-endless-midnight-2027-1440x500.jpg",
       "cqTags": [
@@ -4209,7 +3638,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/thumbnail-comix-endless-midnight-2027-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic: New Years Eve Edition",
+      "title": "Spinnato's Comedy Magic: New Years Eve Edition",
       "startDate": "2026-12-31T16:00:00",
       "endDate": "2026-12-31T19:00:00",
       "allDayEvent": false,
@@ -4488,7 +3917,7 @@
     {
       "id": "69417570fe0e848597e76d8597d39fdb",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_avalon/nye-nightlife-tommy-carlucci-1231.html",
-      "artist": "New Year\u0027s Eve with DJ Tommy Carlucci",
+      "artist": "New Year's Eve with DJ Tommy Carlucci",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/carousel-avalon-nye-2027-carlucci-1440x500.png",
       "cqTags": [
@@ -4528,7 +3957,7 @@
       "category": "Dance",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/thumbnail--avalon-nye-2027-carlucci-480x290.png",
-      "title": "New Year\u0027s Eve with DJ Tommy Carlucci at Avalon Nightclub",
+      "title": "New Year's Eve with DJ Tommy Carlucci at Avalon Nightclub",
       "startDate": "2026-12-31T21:00:00",
       "endDate": "2026-12-31T23:45:00",
       "allDayEvent": false,
@@ -4544,7 +3973,7 @@
     {
       "id": "c5c69ac0204f71601382b451e78ac2ff",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_vista/nye-vista-lounge-dj-durso-1231.html",
-      "artist": "New Year\u0027s Eve with DJ Durso",
+      "artist": "New Year's Eve with DJ Durso",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/carousel-vista-nye-2027-1440x500.png",
       "cqTags": [
@@ -4572,7 +4001,7 @@
       "category": "NYE",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/thumbnail-vista-nye-2027-480x290.png",
-      "title": "New Year\u0027s Eve with DJ Durso",
+      "title": "New Year's Eve with DJ Durso",
       "startDate": "2026-12-31T21:00:00",
       "endDate": "2026-12-31T23:45:00",
       "allDayEvent": false,
@@ -4588,7 +4017,7 @@
     {
       "id": "f2217a440fe9b213f1ecac1eea0cb09b",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/nye-celebration-on-the-concourse.html",
-      "artist": "New Year\u0027s Eve Celebration on the Concourse",
+      "artist": "New Year's Eve Celebration on the Concourse",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/carousel-msct-endless-midnight-celebration-on-the-concourse-1440x500.jpg",
       "cqTags": [
@@ -4616,7 +4045,7 @@
       "category": "NYE",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/NYE_Endless_Midnight/2026/thumbnail-msct-endless-midnight-celebration-on-the-concourse-landing-480x289.jpg",
-      "title": "New Year\u0027s Eve Celebration on the Concourse",
+      "title": "New Year's Eve Celebration on the Concourse",
       "startDate": "2026-12-31T21:00:00",
       "endDate": "2026-12-31T23:59:00",
       "allDayEvent": false,
@@ -4948,7 +4377,7 @@
     {
       "id": "3b69c4e5dc77fc42324a98e27d56986e",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/nye-spinnatos-comedy-magic-0101.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
+      "artist": "Spinnato's Comedy Magic",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
       "cqTags": [
@@ -4972,7 +4401,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
+      "title": "Spinnato's Comedy Magic",
       "startDate": "2027-01-01T18:00:00",
       "endDate": "2027-01-01T18:00:00",
       "allDayEvent": false,
@@ -5036,7 +4465,7 @@
     {
       "id": "32e64d7502dcfb9862c76e9bb53bc3da",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/nye-spinnatos-comedy-magic-0102.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
+      "artist": "Spinnato's Comedy Magic",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
       "cqTags": [
@@ -5060,7 +4489,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
+      "title": "Spinnato's Comedy Magic",
       "startDate": "2027-01-02T16:00:00",
       "endDate": "2027-01-02T17:00:00",
       "allDayEvent": false,
@@ -5124,7 +4553,7 @@
     {
       "id": "e0c4581f191c8db88d5f3aceff675ef4",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_comix-comedy-club/nye-spinnatos-comedy-magic-0103.html",
-      "artist": "Spinnato\u0027s Comedy Magic",
+      "artist": "Spinnato's Comedy Magic",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-1440x500.jpg",
       "cqTags": [
@@ -5148,7 +4577,7 @@
       "category": "Comedy",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Comix/2027/01/spinnato-magic-480x289.jpg",
-      "title": "Spinnato\u0027s Comedy Magic",
+      "title": "Spinnato's Comedy Magic",
       "startDate": "2027-01-03T17:00:00",
       "endDate": "2027-01-03T19:00:00",
       "allDayEvent": false,
@@ -5636,7 +5065,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -5644,7 +5073,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:event/entertaintment/family",
@@ -5655,7 +5084,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/ec3-convention/thumbnail-ec3-2026-480x2891.jpg",
       "title": "East Coast Collectibles Convention",
@@ -5664,7 +5093,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/expo-east-coast-collectibles-convention-0117.html",
       "ongoing": false,
@@ -5777,21 +5206,21 @@
     {
       "id": "5b475b8faa77e2055516ad9cdc94f998",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/swff-tinis-treats-0121.html",
-      "artist": "Tinis \u0026 Treats",
+      "artist": "Tinis & Treats",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/carousel-swff-tinis-and-treats-1440x500.jpg",
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:venue/a-t-y-bar-bonbons",
-          "value": "A.T.Y. Bar \u0026 Bonbons"
+          "value": "A.T.Y. Bar & Bonbons"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -5806,16 +5235,16 @@
           "value": "Nightlife"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-tinis-and-treats-480x289.jpg",
-      "title": "Tinis \u0026 Treats",
+      "title": "Tinis & Treats",
       "startDate": "2027-01-21T21:00:00",
       "endDate": "2027-01-21T23:00:00",
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "A.T.Y. Bar \u0026 Bonbons",
+      "location": "A.T.Y. Bar & Bonbons",
       "locationURL": "/content/mohegansun/en/poi/dining/aty-bar-bonbons.html",
       "url": "/sun-wine-and-food-fest.html#tinistreats",
       "ongoing": false,
@@ -5831,15 +5260,15 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -5850,7 +5279,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-grand-tasting-1-480x289.jpg",
       "title": "Grand Tasting Day One",
@@ -5859,7 +5288,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/sun-wine-and-food-fest.html#grandtastingdayone",
       "ongoing": false,
@@ -5869,17 +5298,17 @@
     {
       "id": "5811724e1624f751324ce19a6ba33efe",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/swff-spirits-cigars-0122.html",
-      "artist": "Spirits \u0026 Cigars Presented by Mohegan Sun\u0027s Barrel Select Program Day One",
+      "artist": "Spirits & Cigars Presented by Mohegan Sun's Barrel Select Program Day One",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/carousel-swff-spirits-and-cigars-1440x500.jpg",
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -5898,10 +5327,10 @@
           "value": "Nightlife"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-spirits-cigars-480x289.jpg",
-      "title": "Spirits \u0026 Cigars Presented by Mohegan Sun\u0027s Barrel Select Program Day One",
+      "title": "Spirits & Cigars Presented by Mohegan Sun's Barrel Select Program Day One",
       "startDate": "2027-01-22T20:00:00",
       "endDate": "2027-01-22T22:00:00",
       "allDayEvent": false,
@@ -5923,11 +5352,11 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -5946,7 +5375,7 @@
           "value": "The Cabaret Theatre"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-rose-480x289.jpg",
       "title": "Rosé and Spritz Soirée Hosted by Chef Shawn Osbey",
@@ -6019,15 +5448,15 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6042,7 +5471,7 @@
           "value": "Nightlife"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-ice-bar-480x289.jpg",
       "title": "Ice Bar Experience",
@@ -6051,7 +5480,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/sun-wine-and-food-fest.html#icebar",
       "ongoing": false,
@@ -6067,15 +5496,15 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6086,7 +5515,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-grand-tasting-2-480x289.jpg",
       "title": "Grand Tasting Day Two",
@@ -6095,7 +5524,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/sun-wine-and-food-fest.html#grandtastingdaytwo",
       "ongoing": false,
@@ -6111,15 +5540,15 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -6134,7 +5563,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-blind-wine-tasting-480x289.jpg",
       "title": "Blind Wine Tasting Seminar Hosted by The USA Wine Team",
@@ -6143,7 +5572,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/sun-wine-and-food-fest.html#blindtasting",
       "ongoing": false,
@@ -6163,11 +5592,11 @@
         },
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6178,7 +5607,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-vintage-cru-480x289.jpg",
       "title": "Vintage Cru Hosted by the USA Wine Team",
@@ -6197,17 +5626,17 @@
     {
       "id": "ac6963a10ae1d8dba7aedc935766c1a7",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/swff-spirits-cigars-0123.html",
-      "artist": "Spirits \u0026 Cigars Presented by Mohegan Sun\u0027s Barrel Select Program Day Two",
+      "artist": "Spirits & Cigars Presented by Mohegan Sun's Barrel Select Program Day Two",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/carousel-swff-spirits-and-cigars-day-2-1440x500.jpg",
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6222,10 +5651,10 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-spirits-cigars-day-2-480x289.jpg",
-      "title": "Spirits \u0026 Cigars Presented by Mohegan Sun\u0027s Barrel Select Program Day Two",
+      "title": "Spirits & Cigars Presented by Mohegan Sun's Barrel Select Program Day Two",
       "startDate": "2027-01-23T18:00:00",
       "endDate": "2027-01-23T20:00:00",
       "allDayEvent": false,
@@ -6247,11 +5676,11 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:venue/uncas-ballroom",
@@ -6266,7 +5695,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-celebrity-chef-dine-around-480x289.jpg",
       "title": "Celebrity Chef Dine Around",
@@ -6335,11 +5764,11 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6358,7 +5787,7 @@
           "value": "novelle"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-ccda-after-party-480x289.jpg",
       "title": "Celebrity Chef Dine Around After Party",
@@ -6383,11 +5812,11 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6402,7 +5831,7 @@
           "value": "Sift Bake Shop"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-bon-voyage-brunch-480x289.jpg",
       "title": "Bon Voyage Bites",
@@ -6425,15 +5854,15 @@
       "cqTags": [
         {
           "key": "mohegansun:event/entertaintment/sun-winefoodfest",
-          "value": "Sun Wine \u0026 Food Fest"
+          "value": "Sun Wine & Food Fest"
         },
         {
           "key": "mohegansun:event/entertaintment/tastings",
-          "value": "Food, Tastings \u0026 Festivals"
+          "value": "Food, Tastings & Festivals"
         },
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6444,7 +5873,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Sun Wine \u0026 Food Fest",
+      "category": "Sun Wine & Food Fest",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/SunFests/SWFF/2027/thumbnail-swff-wine-masterclass-480x289.jpg",
       "title": "Italian Wine Masterclass Presented by The USA Wine Team",
@@ -6453,7 +5882,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/sun-wine-and-food-fest.html#masterclass",
       "ongoing": false,
@@ -6469,7 +5898,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6477,14 +5906,14 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Hartford_Boat_Show/thumbnail-hartford-boat-show-480x289.jpg",
       "title": "Hartford Boat Show",
@@ -6493,7 +5922,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/hartford-boat-show-0128.html",
       "ongoing": false,
@@ -6557,7 +5986,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6565,14 +5994,14 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Hartford_Boat_Show/thumbnail-hartford-boat-show-480x289.jpg",
       "title": "Hartford Boat Show",
@@ -6581,7 +6010,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/hartford-boat-show-0129.html",
       "ongoing": false,
@@ -6682,7 +6111,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6690,14 +6119,14 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Hartford_Boat_Show/thumbnail-hartford-boat-show-480x289.jpg",
       "title": "Hartford Boat Show",
@@ -6706,7 +6135,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/hartford-boat-show-0130.html",
       "ongoing": false,
@@ -6770,7 +6199,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -6778,14 +6207,14 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Hartford_Boat_Show/thumbnail-hartford-boat-show-480x289.jpg",
       "title": "Hartford Boat Show",
@@ -6794,7 +6223,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/hartford-boat-show-0131.html",
       "ongoing": false,
@@ -6944,7 +6373,7 @@
     {
       "id": "8dbf1f3b8aa4b546f667e158ecbbb708",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/big-east-0305.html",
-      "artist": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "artist": "2027 BIG EAST Women's Basketball Tournament",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/carousel-big-east-2027-womens-tournament-1440x500.jpg",
       "cqTags": [
@@ -6972,7 +6401,7 @@
       "category": "Sports",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/thumbnail-big-east-2027-womens-tournament-480x289.jpg",
-      "title": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "title": "2027 BIG EAST Women's Basketball Tournament",
       "startDate": "2027-03-05T11:00:00",
       "endDate": "2027-03-05T18:00:00",
       "allDayEvent": false,
@@ -7032,7 +6461,7 @@
     {
       "id": "a6e0c700f96ae55efbbbc43641ccb4ed",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/big-east-0306.html",
-      "artist": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "artist": "2027 BIG EAST Women's Basketball Tournament",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/carousel-big-east-2027-womens-tournament-1440x500.jpg",
       "cqTags": [
@@ -7060,7 +6489,7 @@
       "category": "Sports",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/thumbnail-big-east-2027-womens-tournament-480x289.jpg",
-      "title": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "title": "2027 BIG EAST Women's Basketball Tournament",
       "startDate": "2027-03-06T11:30:00",
       "endDate": "2027-03-06T16:00:00",
       "allDayEvent": false,
@@ -7076,7 +6505,7 @@
     {
       "id": "9ed432dac0d4aa86411bc3560da2e379",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/big-east-0306-2.html",
-      "artist": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "artist": "2027 BIG EAST Women's Basketball Tournament",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/carousel-big-east-2027-womens-tournament-1440x500.jpg",
       "cqTags": [
@@ -7104,7 +6533,7 @@
       "category": "Sports",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/thumbnail-big-east-2027-womens-tournament-480x289.jpg",
-      "title": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "title": "2027 BIG EAST Women's Basketball Tournament",
       "startDate": "2027-03-06T18:30:00",
       "endDate": "2027-03-06T23:00:00",
       "allDayEvent": false,
@@ -7120,7 +6549,7 @@
     {
       "id": "8b791d231f26f5951b6cf7be4759e38c",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/big-east-0307.html",
-      "artist": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "artist": "2027 BIG EAST Women's Basketball Tournament",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/carousel-big-east-2027-womens-tournament-1440x500.jpg",
       "cqTags": [
@@ -7148,7 +6577,7 @@
       "category": "Sports",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/thumbnail-big-east-2027-womens-tournament-480x289.jpg",
-      "title": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "title": "2027 BIG EAST Women's Basketball Tournament",
       "startDate": "2027-03-07T14:30:00",
       "endDate": "2027-03-07T19:00:00",
       "allDayEvent": false,
@@ -7164,7 +6593,7 @@
     {
       "id": "88f494efa2e8a82521fd7327d25d99ad",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/big-east-0308.html",
-      "artist": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "artist": "2027 BIG EAST Women's Basketball Tournament",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/carousel-big-east-2027-womens-tournament-1440x500.jpg",
       "cqTags": [
@@ -7192,7 +6621,7 @@
       "category": "Sports",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/big-east-womens-tournament/thumbnail-big-east-2027-womens-tournament-480x289.jpg",
-      "title": "2027 BIG EAST Women\u0027s Basketball Tournament",
+      "title": "2027 BIG EAST Women's Basketball Tournament",
       "startDate": "2027-03-08T19:00:00",
       "endDate": "2027-03-08T21:00:00",
       "allDayEvent": false,
@@ -7374,14 +6803,14 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Gamer_Con/thumbnail-ct-gamercon-480x289.jpg",
       "title": "CTGamerCon",
@@ -7418,14 +6847,14 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Gamer_Con/thumbnail-ct-gamercon-480x289.jpg",
       "title": "CTGamerCon",
@@ -7494,7 +6923,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -7502,7 +6931,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:event/entertaintment/family",
@@ -7513,7 +6942,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/ec3-convention/thumbnail-ec3-2026-480x2891.jpg",
       "title": "East Coast Collectibles Convention",
@@ -7522,7 +6951,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/expo-east-coast-collectibles-convention-0327.html",
       "ongoing": false,
@@ -7576,7 +7005,7 @@
     {
       "id": "16242dbf08d3063d0a450e7f071dcb2b",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_wolf_den/marcy-playground-wheatus-0327.html",
-      "artist": "Marcy Playground \u0026 Wheatus",
+      "artist": "Marcy Playground & Wheatus",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Carousel-Wolf_Den_Generic-1440x500.jpg",
       "cqTags": [
@@ -7604,7 +7033,7 @@
       "category": "Rock",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Wolf_Den/Thumbnail-Wolf_Den_Generic-480x289.jpg",
-      "title": "Marcy Playground \u0026 Wheatus",
+      "title": "Marcy Playground & Wheatus",
       "startDate": "2027-03-27T20:00:00",
       "endDate": "2027-03-27T22:00:00",
       "allDayEvent": false,
@@ -7727,7 +7156,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -7735,7 +7164,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -7746,7 +7175,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/New_England_Tattoo_Expo/thumbnail-new-england-tattoo-expo-480x289.jpg",
       "title": "New England Tattoo Expo",
@@ -7755,7 +7184,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/expo-new-england-tattoo-expo-0409.html",
       "ongoing": false,
@@ -7815,7 +7244,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -7823,7 +7252,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -7834,7 +7263,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/New_England_Tattoo_Expo/thumbnail-new-england-tattoo-expo-480x289.jpg",
       "title": "New England Tattoo Expo",
@@ -7843,7 +7272,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/expo-new-england-tattoo-expo-0410.html",
       "ongoing": false,
@@ -7911,7 +7340,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -7919,7 +7348,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/utility",
@@ -7930,7 +7359,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/New_England_Tattoo_Expo/thumbnail-new-england-tattoo-expo-480x289.jpg",
       "title": "New England Tattoo Expo",
@@ -7939,7 +7368,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/expo-new-england-tattoo-expo-0411.html",
       "ongoing": false,
@@ -8015,7 +7444,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
@@ -8026,7 +7455,7 @@
           "value": "The Cabaret Theatre"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/cabaret/e-h/fitness-atlantic/thumbnail-fitness-atlantic-480x289.jpg",
       "title": "Fitness Atlantic Transformation Show",
@@ -8059,7 +7488,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:displayarea/upcoming",
@@ -8070,7 +7499,7 @@
           "value": "The Cabaret Theatre"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/cabaret/e-h/fitness-atlantic/thumbnail-fitness-atlantic-480x289.jpg",
       "title": "Fitness Atlantic Finals Gala",
@@ -8353,7 +7782,7 @@
     {
       "id": "dab954504e87c49dae7c25ea990d9d57",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/papa-roach.html",
-      "artist": "Papa Roach with special guests Ice Nine Kills \u0026 Ninth Key",
+      "artist": "Papa Roach with special guests Ice Nine Kills & Ninth Key",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Entertainers/M-P/papa-roach-ice-nine-kills/carousel-papa-roach-ice-nine-kills-1440x500.jpg",
       "cqTags": [
@@ -8585,7 +8014,7 @@
     {
       "id": "4c87944a3bc186a2414d494ecdf4cbb5",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/greta-van-fleet.html",
-      "artist": "Greta Van Fleet with special guests Portugal. The Man \u0026 Friko",
+      "artist": "Greta Van Fleet with special guests Portugal. The Man & Friko",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Entertainers/E-H/greta-van-fleet/carousel-greta-van-fleet-1440x500.jpg",
       "cqTags": [
@@ -8637,7 +8066,7 @@
     {
       "id": "a8d4adb97ce9105b1bda2f3bf01e6014",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/all-time-low.html",
-      "artist": "All Time Low Presents So Wrong It\u0027s Right Forever with special guests The Starting Line and We The Kings",
+      "artist": "All Time Low Presents So Wrong It's Right Forever with special guests The Starting Line and We The Kings",
       "buttonText": "Learn More",
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Entertainers/A-D/all-time-low/carousel-all-time-low-1440x500.jpg",
       "cqTags": [
@@ -8687,7 +8116,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -8699,7 +8128,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:event/entertaintment/family",
@@ -8710,7 +8139,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Terrificon/thumbnail-terrificon-480x289.jpg",
       "title": "TerrifiCon",
@@ -8719,7 +8148,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/terrificon-0813.html",
       "ongoing": false,
@@ -8735,7 +8164,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -8747,7 +8176,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:event/entertaintment/family",
@@ -8758,7 +8187,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Terrificon/thumbnail-terrificon-480x289.jpg",
       "title": "TerrifiCon",
@@ -8767,7 +8196,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/terrificon-0814.html",
       "ongoing": false,
@@ -8783,7 +8212,7 @@
       "cqTags": [
         {
           "key": "mohegansun:venue/expo-center",
-          "value": "Earth Expo \u0026 Convention Center"
+          "value": "Earth Expo & Convention Center"
         },
         {
           "key": "mohegansun:displayarea/carousal",
@@ -8795,7 +8224,7 @@
         },
         {
           "key": "mohegansun:event/entertaintment/conventions",
-          "value": "Conventions \u0026 Expos"
+          "value": "Conventions & Expos"
         },
         {
           "key": "mohegansun:event/entertaintment/family",
@@ -8806,7 +8235,7 @@
           "value": "Upcoming"
         }
       ],
-      "category": "Conventions \u0026 Expos",
+      "category": "Conventions & Expos",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/Terrificon/thumbnail-terrificon-480x289.jpg",
       "title": "TerrifiCon",
@@ -8815,7 +8244,7 @@
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
-      "location": "Earth Expo \u0026 Convention Center",
+      "location": "Earth Expo & Convention Center",
       "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-expo-center.html",
       "url": "/events-and-promotions/schedule-of-events/terrificon-0815.html",
       "ongoing": false,
@@ -8924,130 +8353,16 @@
       "end": "2026-12-05T00:00:00"
     },
     {
-      "eventRef": "de45549198f79936335707cced3b92f0",
-      "allDay": false,
-      "start": "2026-12-05T06:00:00",
-      "end": "2026-12-05T23:45:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2026-12-05T12:00:00",
-      "end": "2026-12-05T22:00:00"
-    },
-    {
-      "eventRef": "d9f949a27caf74ac8e8063e5ac781e57",
-      "allDay": false,
-      "start": "2026-12-05T16:00:00",
-      "end": "2026-12-05T17:00:00"
-    },
-    {
-      "eventRef": "ca8ad095432b339f686472de5094996c",
-      "allDay": false,
-      "start": "2026-12-05T17:30:00",
-      "end": "2026-12-05T20:00:00"
-    },
-    {
-      "eventRef": "580f5c175cf37babb7fa2bdda799cfcb",
-      "allDay": false,
-      "start": "2026-12-05T19:00:00",
-      "end": "2026-12-05T22:00:00"
-    },
-    {
-      "eventRef": "d76862279eb6941472ea5d34ba2af7de",
-      "allDay": false,
-      "start": "2026-12-05T20:00:00",
-      "end": "2026-12-05T22:00:00"
-    },
-    {
-      "eventRef": "dafca9c279bb1680d3f89e19c3a0549b",
-      "allDay": false,
-      "start": "2026-12-05T20:00:00",
-      "end": "2026-12-05T23:00:00"
-    },
-    {
-      "eventRef": "6ed93a28a44f67729add21a65f6b4268",
-      "allDay": false,
-      "start": "2026-12-05T21:00:00",
-      "end": "2026-12-05T23:00:00"
-    },
-    {
-      "eventRef": "ed5e6fc4fc229a3253a0074b5d6cda88",
-      "allDay": false,
-      "start": "2026-12-05T21:00:00",
-      "end": "2026-12-05T23:45:00"
-    },
-    {
-      "eventRef": "4bb3fa4032dec6b52ec024c2af6ca170",
-      "allDay": false,
-      "start": "2026-12-05T21:00:00",
-      "end": "2026-12-05T23:59:00"
-    },
-    {
-      "eventRef": "c4d85c8d31c8d6f8c7b450a3951d3f70",
-      "allDay": false,
-      "start": "2026-12-05T21:15:00",
-      "end": "2026-12-05T23:00:00"
-    },
-    {
-      "eventRef": "697d2933b365e04dcab74fea6c4a4901",
-      "allDay": false,
-      "start": "2026-12-05T22:00:00",
-      "end": "2026-12-05T23:00:00"
-    },
-    {
-      "eventRef": "83654190a3ec72c110c850588a99fab1",
-      "allDay": false,
-      "start": "2026-12-05T22:00:00",
-      "end": "2026-12-05T23:45:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2026-12-06T12:00:00",
-      "end": "2026-12-06T20:00:00"
-    },
-    {
       "eventRef": "77b7833e0d82b89481c5ef98d74852b2",
       "allDay": false,
       "start": "2026-12-06T12:00:00",
       "end": "2026-12-12T20:00:00"
     },
     {
-      "eventRef": "d1303388564e21c71371509ea5dad688",
-      "allDay": false,
-      "start": "2026-12-06T13:00:00",
-      "end": "2026-12-06T16:00:00"
-    },
-    {
-      "eventRef": "6506fecdd8ac9fd1223fe3bde3ae49c2",
-      "allDay": false,
-      "start": "2026-12-06T16:30:00",
-      "end": "2026-12-06T19:30:00"
-    },
-    {
       "eventRef": "e7bd88e1b75f66f06c0994655e8cbbe8",
       "allDay": false,
       "start": "2026-12-06T17:00:00",
       "end": "2026-12-06T18:00:00"
-    },
-    {
-      "eventRef": "bc23412a0aa94528a45738e8858529af",
-      "allDay": false,
-      "start": "2026-12-06T17:30:00",
-      "end": "2026-12-06T20:00:00"
-    },
-    {
-      "eventRef": "5da61097b6b618975d52a242587f261e",
-      "allDay": false,
-      "start": "2026-12-06T19:00:00",
-      "end": "2026-12-06T20:00:00"
-    },
-    {
-      "eventRef": "88b1f71043fad0cf0e54c6f86264e1ee",
-      "allDay": false,
-      "start": "2026-12-06T19:00:00",
-      "end": "2026-12-06T22:00:00"
     },
     {
       "eventRef": "9c8c4f96dcc8347cd31df802a8e3f116",
