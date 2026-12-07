@@ -1,5 +1,5 @@
 {
-  "searchEndDate": "2028-01-09",
+  "searchEndDate": "2028-01-10",
   "events": [
     {
       "id": "77b7833e0d82b89481c5ef98d74852b2",
@@ -30,351 +30,6 @@
       "locationURL": "/content/mohegansun/en/poi/dining/game-on.html",
       "url": "/events-and-promotions/schedule-of-events/sunday-sweepstakes-game-on.html",
       "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "9c8c4f96dcc8347cd31df802a8e3f116",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/megan-moroney-1206.html",
-      "artist": "Megan Moroney",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Entertainers/M-P/megan-maroney/carousel-megan-moroney-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:event/entertaintment/country",
-          "value": "Country"
-        },
-        {
-          "key": "mohegansun:venue/mohegan-sun-arena",
-          "value": "Mohegan Sun Arena"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        },
-        {
-          "key": "mohegansun:displayarea/carousal",
-          "value": "Carousal"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/pop",
-          "value": "Pop"
-        }
-      ],
-      "category": "Country",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Entertainers/M-P/megan-maroney/thumbnail-megan-moroney-480x289.jpg",
-      "title": "Megan Moroney",
-      "startDate": "2026-12-06T20:00:00",
-      "endDate": "2026-12-06T23:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "Mohegan Sun Arena",
-      "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-arena.html",
-      "url": "/events-and-promotions/schedule-of-events/_arena/megan-moroney-1206.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": [
-        {
-          "propertyId": "mohegansun",
-          "groupType": "EV",
-          "groupCode": "EAC6SL",
-          "functionId": "4"
-        }
-      ]
-    },
-    {
-      "id": "6ed93a28a44f67729add21a65f6b4268",
-      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
-      "artist": "Vista Lounge Dance Party",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Nightlife/Vista/Carousel-Vista_DJ_Generic-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:venue/vista-lounge",
-          "value": "VISTA Lounge"
-        },
-        {
-          "key": "mohegansun:event/entertaintment/nightlife",
-          "value": "Nightlife"
-        }
-      ],
-      "category": "Nightlife",
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Vista/Thumbnail-Vista_DJ_Generic-480x289.jpg",
-      "title": "Vista Lounge Dance Party",
-      "startDate": "2026-08-01T21:00:00",
-      "endDate": "2026-08-01T23:00:00",
-      "allDayEvent": false,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "location": "VISTA Lounge",
-      "locationURL": "/content/mohegansun/en/poi/dining/vista-lounge.html",
-      "url": "/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
-      "ongoing": false,
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "b1d523296cf3c7d5a04aca8bfc4025b9",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/military-discounts.html",
-      "artist": "Military Discounts",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/Vets_Rock/Carousel-Veterans_Day_Specials-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/Military_Discount/Thumbnail-Military_Discount-480x289.jpg",
-      "title": "Military Discounts",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2025-01-01T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/military-discounts.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "c3978db4abcec18f1e6525920d543d4b",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/status-points-online.html",
-      "artist": "Online Gaming - Earn Status Points Online",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-status-points-online-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-status-point-online-promo-480x289.jpg",
-      "title": "Online Gaming - Status Points",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2025-06-11T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/status-points-online.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "38343283bd42a46c2c673cc357401318",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/refer-a-friend.html",
-      "artist": "Online Gaming - Refer A Friend",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-refer-a-friend-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-refer-a-friend-promo-480x289.jpg",
-      "title": "Online Gaming - Refer A Friend",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2025-03-06T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/refer-a-friend.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "41c9ac4f771216d0e90fd3375c301e73",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/daily-jackpot.html",
-      "artist": "Online Gaming - Daily Jackpot",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-daily-jackpot-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/2025/daily-jackpot/thumbnail-daily-jackpot-promo-480x289.jpg",
-      "title": "Online Gaming - Daily Jackpot",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2025-06-11T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/daily-jackpot.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 31, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "2c9ee7e38f28af185c2ff01246f21cf2",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/welcome_offer.html",
-      "artist": "Online Gaming - Welcome Offer",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-welcome-offer-promo-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/online",
-          "value": "Online Casino"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-welcome-offer-promo-480x289.jpg",
-      "title": "Online Gaming - Welcome Offer",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-08-19T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Event",
-      "displayType": "Event",
-      "url": "/events-and-promotions/promotions/welcome_offer.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Aug 18, 2027",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "ee83b7950412af80865eeb190dfd2b50",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/full-court-fan-experience.html",
-      "artist": "Full Court Fan Experience",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/carousel-full-court-fan-experience-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        },
-        {
-          "key": "mohegansun:displayarea/utility",
-          "value": "Utility"
-        },
-        {
-          "key": "mohegansun:promotions/kiosk-promotion",
-          "value": "Kiosk Promotion"
-        },
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:promotions/daily",
-          "value": "Daily"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/thumbnail-full-court-fan-experience-480x289.jpg",
-      "title": "Full Court Fan Experience",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-09-04T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/full-court-fan-experience.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Dec 11, 2026",
-      "redeemed": false,
-      "invitedEventIds": []
-    },
-    {
-      "id": "b3d54f098341653ce73913e3d1952382",
-      "path": "/content/mohegansun/en/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
-      "artist": "$75,000 Jackpot Celebration",
-      "buttonText": "Learn More",
-      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/carousel-75k-jackpot-celebration-1226-0327-1440x500.jpg",
-      "cqTags": [
-        {
-          "key": "mohegansun:promotions",
-          "value": "Promotions"
-        },
-        {
-          "key": "mohegansun:promotions/daily",
-          "value": "Daily"
-        },
-        {
-          "key": "mohegansun:displayarea/ongoing-event",
-          "value": "Ongoing Event"
-        },
-        {
-          "key": "mohegansun:displayarea/upcoming",
-          "value": "Upcoming"
-        }
-      ],
-      "description": "",
-      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/thumbnail-75k-jackpot-celebration-1226-0327-480x289.jpg",
-      "title": "$75,000 Jackpot Celebration",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-12-05T00:00:00",
-      "allDayEvent": true,
-      "dropdown": "Promo",
-      "displayType": "Promo",
-      "url": "/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
-      "ongoing": true,
-      "ongoingDescription": "Daily until Mar 6, 2027",
       "redeemed": false,
       "invitedEventIds": []
     },
@@ -467,6 +122,292 @@
           "functionId": "4"
         }
       ]
+    },
+    {
+      "id": "6ed93a28a44f67729add21a65f6b4268",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
+      "artist": "Vista Lounge Dance Party",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Nightlife/Vista/Carousel-Vista_DJ_Generic-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        },
+        {
+          "key": "mohegansun:venue/vista-lounge",
+          "value": "VISTA Lounge"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/nightlife",
+          "value": "Nightlife"
+        }
+      ],
+      "category": "Nightlife",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Vista/Thumbnail-Vista_DJ_Generic-480x289.jpg",
+      "title": "Vista Lounge Dance Party",
+      "startDate": "2026-08-01T21:00:00",
+      "endDate": "2026-08-01T23:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "VISTA Lounge",
+      "locationURL": "/content/mohegansun/en/poi/dining/vista-lounge.html",
+      "url": "/events-and-promotions/schedule-of-events/_vista/vista-lounge-dance-party.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "b1d523296cf3c7d5a04aca8bfc4025b9",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/military-discounts.html",
+      "artist": "Military Discounts",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/Vets_Rock/Carousel-Veterans_Day_Specials-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:promotions",
+          "value": "Promotions"
+        },
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/Military_Discount/Thumbnail-Military_Discount-480x289.jpg",
+      "title": "Military Discounts",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2025-01-01T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Promo",
+      "displayType": "Promo",
+      "url": "/events-and-promotions/promotions/military-discounts.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "c3978db4abcec18f1e6525920d543d4b",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/status-points-online.html",
+      "artist": "Online Gaming - Earn Status Points Online",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-status-points-online-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-status-point-online-promo-480x289.jpg",
+      "title": "Online Gaming - Status Points",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2025-06-11T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/status-points-online.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "38343283bd42a46c2c673cc357401318",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/refer-a-friend.html",
+      "artist": "Online Gaming - Refer A Friend",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-refer-a-friend-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-refer-a-friend-promo-480x289.jpg",
+      "title": "Online Gaming - Refer A Friend",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2025-03-06T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/refer-a-friend.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "41c9ac4f771216d0e90fd3375c301e73",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/daily-jackpot.html",
+      "artist": "Online Gaming - Daily Jackpot",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-daily-jackpot-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/2025/daily-jackpot/thumbnail-daily-jackpot-promo-480x289.jpg",
+      "title": "Online Gaming - Daily Jackpot",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2025-06-11T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/daily-jackpot.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 31, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "2c9ee7e38f28af185c2ff01246f21cf2",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/welcome_offer.html",
+      "artist": "Online Gaming - Welcome Offer",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/carousel-welcome-offer-promo-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/online",
+          "value": "Online Casino"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/online-gaming/thumbnail-welcome-offer-promo-480x289.jpg",
+      "title": "Online Gaming - Welcome Offer",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2026-08-19T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "url": "/events-and-promotions/promotions/welcome_offer.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Aug 18, 2027",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "ee83b7950412af80865eeb190dfd2b50",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/full-court-fan-experience.html",
+      "artist": "Full Court Fan Experience",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/carousel-full-court-fan-experience-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        },
+        {
+          "key": "mohegansun:displayarea/utility",
+          "value": "Utility"
+        },
+        {
+          "key": "mohegansun:promotions/kiosk-promotion",
+          "value": "Kiosk Promotion"
+        },
+        {
+          "key": "mohegansun:promotions",
+          "value": "Promotions"
+        },
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:promotions/daily",
+          "value": "Daily"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/2026/full-court-fan-experience/thumbnail-full-court-fan-experience-480x289.jpg",
+      "title": "Full Court Fan Experience",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2026-09-04T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Promo",
+      "displayType": "Promo",
+      "url": "/events-and-promotions/promotions/full-court-fan-experience.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Dec 11, 2026",
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "b3d54f098341653ce73913e3d1952382",
+      "path": "/content/mohegansun/en/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
+      "artist": "$75,000 Jackpot Celebration",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/carousel-75k-jackpot-celebration-1226-0327-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:promotions",
+          "value": "Promotions"
+        },
+        {
+          "key": "mohegansun:promotions/daily",
+          "value": "Daily"
+        },
+        {
+          "key": "mohegansun:displayarea/ongoing-event",
+          "value": "Ongoing Event"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Playing/Promotions/75k_Jackpot_Celebration/thumbnail-75k-jackpot-celebration-1226-0327-480x289.jpg",
+      "title": "$75,000 Jackpot Celebration",
+      "startDate": "2026-12-07T00:00:00",
+      "endDate": "2026-12-05T00:00:00",
+      "allDayEvent": true,
+      "dropdown": "Promo",
+      "displayType": "Promo",
+      "url": "/events-and-promotions/promotions/75k-jackpot-celebration-march.html",
+      "ongoing": true,
+      "ongoingDescription": "Daily until Mar 6, 2027",
+      "redeemed": false,
+      "invitedEventIds": []
     },
     {
       "id": "f1b5d15e87c4cd8d32623510b2491bbf",
@@ -603,20 +544,20 @@
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
       "cqTags": [
         {
-          "key": "mohegansun:venue/titanic",
-          "value": "The Legend of the Titanic"
-        },
-        {
           "key": "mohegansun:event/entertaintment/family",
           "value": "Family"
+        },
+        {
+          "key": "mohegansun:venue/titanic",
+          "value": "The Legend of the Titanic"
         }
       ],
       "category": "Family",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
       "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-11-25T12:00:00",
-      "endDate": "2026-11-25T21:00:00",
+      "startDate": "2026-12-09T12:00:00",
+      "endDate": "2026-12-09T21:00:00",
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
@@ -722,8 +663,8 @@
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
       "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-12-06T00:00:00",
-      "endDate": "2026-11-26T00:00:00",
+      "startDate": "2026-12-10T00:00:00",
+      "endDate": "2026-12-10T00:00:00",
       "allDayEvent": true,
       "dropdown": "Event",
       "displayType": "Event",
@@ -1066,20 +1007,20 @@
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
       "cqTags": [
         {
-          "key": "mohegansun:venue/titanic",
-          "value": "The Legend of the Titanic"
-        },
-        {
           "key": "mohegansun:event/entertaintment/family",
           "value": "Family"
+        },
+        {
+          "key": "mohegansun:venue/titanic",
+          "value": "The Legend of the Titanic"
         }
       ],
       "category": "Family",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
       "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-11-20T12:00:00",
-      "endDate": "2026-11-20T22:00:00",
+      "startDate": "2026-12-11T12:00:00",
+      "endDate": "2026-12-11T22:00:00",
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
@@ -1442,20 +1383,20 @@
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
       "cqTags": [
         {
-          "key": "mohegansun:venue/titanic",
-          "value": "The Legend of the Titanic"
-        },
-        {
           "key": "mohegansun:event/entertaintment/family",
           "value": "Family"
+        },
+        {
+          "key": "mohegansun:venue/titanic",
+          "value": "The Legend of the Titanic"
         }
       ],
       "category": "Family",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
       "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-11-21T12:00:00",
-      "endDate": "2026-11-21T22:00:00",
+      "startDate": "2026-12-12T12:00:00",
+      "endDate": "2026-12-12T22:00:00",
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
@@ -1899,20 +1840,20 @@
       "carousel": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/carousel-the-legend-of-the-titanic-1440x500.jpg",
       "cqTags": [
         {
-          "key": "mohegansun:venue/titanic",
-          "value": "The Legend of the Titanic"
-        },
-        {
           "key": "mohegansun:event/entertaintment/family",
           "value": "Family"
+        },
+        {
+          "key": "mohegansun:venue/titanic",
+          "value": "The Legend of the Titanic"
         }
       ],
       "category": "Family",
       "description": "",
       "imageLink": "/content/dam/mohegansun/Images/Entertainment/Events/2026/the-legend-of-the-titanic/thumbnail-the-legend-of-the-titanic-480x289.jpg",
       "title": "The Legend of the Titanic: The Ultimate Immersive Experience",
-      "startDate": "2026-11-22T12:00:00",
-      "endDate": "2026-11-22T20:00:00",
+      "startDate": "2026-12-13T12:00:00",
+      "endDate": "2026-12-13T20:00:00",
       "allDayEvent": false,
       "dropdown": "Event",
       "displayType": "Event",
@@ -2819,6 +2760,54 @@
       "invitedEventIds": []
     },
     {
+      "id": "2e5d872769cb76eaebb9ad575afe4e01",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_avalon/nightlife-bad-santa-1219.html",
+      "artist": "Bad Santa",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/BadSANTA2026_1440x500px.png",
+      "cqTags": [
+        {
+          "key": "mohegansun:event/entertaintment/rnb",
+          "value": "R & B"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/dance",
+          "value": "Dance"
+        },
+        {
+          "key": "mohegansun:venue/avalon",
+          "value": "Avalon Nightclub"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/nightlife",
+          "value": "Nightlife"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/pop",
+          "value": "Pop"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "category": "R & B",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/BadSANTA2026_480x290px.png",
+      "title": "Bad Santa at Avalon Nightclub",
+      "startDate": "2026-12-19T21:00:00",
+      "endDate": "2026-12-19T23:45:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "Avalon Nightclub",
+      "locationURL": "/content/mohegansun/en/poi/dining/avalon.html",
+      "url": "/events-and-promotions/schedule-of-events/_avalon/nightlife-bad-santa-1219.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
       "id": "8a3fe363cb09048ecba663bc3a7028bc",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_novelle/4-of-a-kind-1219.html",
       "artist": "4 of a Kind",
@@ -3186,6 +3175,58 @@
       "invitedEventIds": []
     },
     {
+      "id": "7c918568221c4d922b05d27bff674951",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_avalon/nightlife-dj-rucker-1225.html",
+      "artist": "DJ Rucker",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/AVALON_2026-12-25_1440x500.png",
+      "cqTags": [
+        {
+          "key": "mohegansun:event/entertaintment/dance",
+          "value": "Dance"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/latin",
+          "value": "Latin"
+        },
+        {
+          "key": "mohegansun:venue/avalon",
+          "value": "Avalon Nightclub"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/nightlife",
+          "value": "Nightlife"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/pop",
+          "value": "Pop"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/rap",
+          "value": "Rap"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "category": "Dance",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/AVALON_2026-12-25_480x290.png",
+      "title": "DJ Rucker at Avalon Nightclub",
+      "startDate": "2026-12-25T21:00:00",
+      "endDate": "2026-12-25T23:45:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "Avalon Nightclub",
+      "locationURL": "/content/mohegansun/en/poi/dining/avalon.html",
+      "url": "/events-and-promotions/schedule-of-events/_avalon/nightlife-dj-rucker-1225.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
       "id": "e77f335a72ad6cffa4e2bc6a3a562415",
       "path": "/content/mohegansun/en/events-and-promotions/promotions/triple-status-points-1226.html",
       "artist": "Triple Status Points",
@@ -3346,6 +3387,58 @@
       "location": "Wolf Den",
       "locationURL": "/content/mohegansun/en/poi/venues/wolf-den.html",
       "url": "/events-and-promotions/schedule-of-events/_wolf_den/raise-your-hands-1226.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
+      "id": "dd686d0e4cc0860e12bb61b0d43e853e",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_avalon/nightlife-cream-1226.html",
+      "artist": "Cream",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/AVALON_2026-12-26_1440x500.png",
+      "cqTags": [
+        {
+          "key": "mohegansun:event/entertaintment/dance",
+          "value": "Dance"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/latin",
+          "value": "Latin"
+        },
+        {
+          "key": "mohegansun:venue/avalon",
+          "value": "Avalon Nightclub"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/nightlife",
+          "value": "Nightlife"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/pop",
+          "value": "Pop"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/rap",
+          "value": "Rap"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "category": "Dance",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Nightlife/Avalon/2026/12/AVALON_2026-12-26_480x290.png",
+      "title": "Cream at Avalon Nightclub",
+      "startDate": "2026-12-26T21:00:00",
+      "endDate": "2026-12-26T23:45:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "Avalon Nightclub",
+      "locationURL": "/content/mohegansun/en/poi/dining/avalon.html",
+      "url": "/events-and-promotions/schedule-of-events/_avalon/nightlife-cream-1226.html",
       "ongoing": false,
       "redeemed": false,
       "invitedEventIds": []
@@ -8012,6 +8105,50 @@
       "invitedEventIds": []
     },
     {
+      "id": "e478a00f03cda55983e354766122fb1d",
+      "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/chicago-styx.html",
+      "artist": "Chicago & Styx",
+      "buttonText": "Learn More",
+      "carousel": "/content/dam/mohegansun/Images/Entertainment/Entertainers/A-D/chicago-and-styx/carousel-chicago-and-styx-1440x500.jpg",
+      "cqTags": [
+        {
+          "key": "mohegansun:displayarea/carousal",
+          "value": "Carousal"
+        },
+        {
+          "key": "mohegansun:event/entertaintment/rock",
+          "value": "Rock"
+        },
+        {
+          "key": "mohegansun:venue/mohegan-sun-arena",
+          "value": "Mohegan Sun Arena"
+        },
+        {
+          "key": "mohegansun:displayarea/utility",
+          "value": "Utility"
+        },
+        {
+          "key": "mohegansun:displayarea/upcoming",
+          "value": "Upcoming"
+        }
+      ],
+      "category": "Rock",
+      "description": "",
+      "imageLink": "/content/dam/mohegansun/Images/Entertainment/Entertainers/A-D/chicago-and-styx/thumbnail-chicago-and-styx-480x289.jpg",
+      "title": "Chicago & Styx",
+      "startDate": "2027-07-16T19:00:00",
+      "endDate": "2027-07-16T23:00:00",
+      "allDayEvent": false,
+      "dropdown": "Event",
+      "displayType": "Event",
+      "location": "Mohegan Sun Arena",
+      "locationURL": "/content/mohegansun/en/poi/venues/mohegan-sun-arena.html",
+      "url": "/events-and-promotions/schedule-of-events/_arena/chicago-styx.html",
+      "ongoing": false,
+      "redeemed": false,
+      "invitedEventIds": []
+    },
+    {
       "id": "4c87944a3bc186a2414d494ecdf4cbb5",
       "path": "/content/mohegansun/en/events-and-promotions/schedule-of-events/_arena/greta-van-fleet.html",
       "artist": "Greta Van Fleet with special guests Portugal. The Man & Friko",
@@ -8357,24 +8494,6 @@
       "allDay": false,
       "start": "2026-12-06T12:00:00",
       "end": "2026-12-12T20:00:00"
-    },
-    {
-      "eventRef": "e7bd88e1b75f66f06c0994655e8cbbe8",
-      "allDay": false,
-      "start": "2026-12-06T17:00:00",
-      "end": "2026-12-06T18:00:00"
-    },
-    {
-      "eventRef": "9c8c4f96dcc8347cd31df802a8e3f116",
-      "allDay": false,
-      "start": "2026-12-06T20:00:00",
-      "end": "2026-12-06T23:00:00"
-    },
-    {
-      "eventRef": "6ed93a28a44f67729add21a65f6b4268",
-      "allDay": false,
-      "start": "2026-12-06T21:00:00",
-      "end": "2026-12-06T23:00:00"
     },
     {
       "eventRef": "a7643e5b110645cef6f7d4bd7f63cce9",
@@ -8929,6 +9048,12 @@
       "end": "2026-12-19T23:00:00"
     },
     {
+      "eventRef": "2e5d872769cb76eaebb9ad575afe4e01",
+      "allDay": false,
+      "start": "2026-12-19T21:00:00",
+      "end": "2026-12-19T23:45:00"
+    },
+    {
       "eventRef": "8a3fe363cb09048ecba663bc3a7028bc",
       "allDay": false,
       "start": "2026-12-19T21:00:00",
@@ -9091,6 +9216,12 @@
       "end": "2026-12-25T23:00:00"
     },
     {
+      "eventRef": "7c918568221c4d922b05d27bff674951",
+      "allDay": false,
+      "start": "2026-12-25T21:00:00",
+      "end": "2026-12-25T23:45:00"
+    },
+    {
       "eventRef": "b6b23a52e00f96d162a9c296d3105cb1",
       "allDay": true,
       "start": "2026-12-26T00:00:00",
@@ -9137,6 +9268,12 @@
       "allDay": false,
       "start": "2026-12-26T21:00:00",
       "end": "2026-12-26T23:00:00"
+    },
+    {
+      "eventRef": "dd686d0e4cc0860e12bb61b0d43e853e",
+      "allDay": false,
+      "start": "2026-12-26T21:00:00",
+      "end": "2026-12-26T23:45:00"
     },
     {
       "eventRef": "2dd3a03481554db07bb484a11fdd8892",
@@ -9775,18 +9912,6 @@
       "end": "2027-01-24T20:00:00"
     },
     {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-01-27T12:00:00",
-      "end": "2027-01-27T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-01-28T00:00:00",
-      "end": "2027-01-28T00:00:00"
-    },
-    {
       "eventRef": "b644ee172c0ee4d3e3229063ab93f0d8",
       "allDay": false,
       "start": "2027-01-28T12:00:00",
@@ -9803,12 +9928,6 @@
       "allDay": false,
       "start": "2027-01-29T12:00:00",
       "end": "2027-01-29T19:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-01-29T12:00:00",
-      "end": "2027-01-29T22:00:00"
     },
     {
       "eventRef": "66aee6a5dae98759d94e99b8d39bee8d",
@@ -9829,12 +9948,6 @@
       "end": "2027-01-30T19:00:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-01-30T12:00:00",
-      "end": "2027-01-30T22:00:00"
-    },
-    {
       "eventRef": "db01d0b66bf7e5d85638c216544c15c2",
       "allDay": false,
       "start": "2027-01-30T20:00:00",
@@ -9847,64 +9960,10 @@
       "end": "2027-01-31T17:00:00"
     },
     {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-01-31T12:00:00",
-      "end": "2027-01-31T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-02-03T12:00:00",
-      "end": "2027-02-03T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-02-04T00:00:00",
-      "end": "2027-02-04T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-02-05T12:00:00",
-      "end": "2027-02-05T22:00:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-02-06T12:00:00",
-      "end": "2027-02-06T22:00:00"
-    },
-    {
       "eventRef": "9b2b746a13ef3111e14ffcb1703daacf",
       "allDay": false,
       "start": "2027-02-06T17:00:00",
       "end": "2027-02-06T21:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-02-07T12:00:00",
-      "end": "2027-02-07T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-02-10T12:00:00",
-      "end": "2027-02-10T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-02-11T00:00:00",
-      "end": "2027-02-11T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-02-12T12:00:00",
-      "end": "2027-02-12T22:00:00"
     },
     {
       "eventRef": "6ec6273a689efc171798d690d9db1258",
@@ -9913,106 +9972,16 @@
       "end": "2027-02-12T23:00:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-02-13T12:00:00",
-      "end": "2027-02-13T22:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-02-14T12:00:00",
-      "end": "2027-02-14T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-02-17T12:00:00",
-      "end": "2027-02-17T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-02-18T00:00:00",
-      "end": "2027-02-18T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-02-19T12:00:00",
-      "end": "2027-02-19T22:00:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-02-20T12:00:00",
-      "end": "2027-02-20T22:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-02-21T12:00:00",
-      "end": "2027-02-21T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-02-24T12:00:00",
-      "end": "2027-02-24T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-02-25T00:00:00",
-      "end": "2027-02-25T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-02-26T12:00:00",
-      "end": "2027-02-26T22:00:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-02-27T12:00:00",
-      "end": "2027-02-27T22:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-02-28T12:00:00",
-      "end": "2027-02-28T20:00:00"
-    },
-    {
       "eventRef": "a4685467ce341108076dcc649c4e04e3",
       "allDay": false,
       "start": "2027-02-28T18:30:00",
       "end": "2027-02-28T23:00:00"
     },
     {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-03-03T12:00:00",
-      "end": "2027-03-03T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-03-04T00:00:00",
-      "end": "2027-03-04T00:00:00"
-    },
-    {
       "eventRef": "8dbf1f3b8aa4b546f667e158ecbbb708",
       "allDay": false,
       "start": "2027-03-05T11:00:00",
       "end": "2027-03-05T18:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-03-05T12:00:00",
-      "end": "2027-03-05T22:00:00"
     },
     {
       "eventRef": "2104d63dadeac006d3ef7f98c8e18ff1",
@@ -10027,22 +9996,10 @@
       "end": "2027-03-06T16:00:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-03-06T12:00:00",
-      "end": "2027-03-06T22:00:00"
-    },
-    {
       "eventRef": "9ed432dac0d4aa86411bc3560da2e379",
       "allDay": false,
       "start": "2027-03-06T18:30:00",
       "end": "2027-03-06T23:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-03-07T12:00:00",
-      "end": "2027-03-07T20:00:00"
     },
     {
       "eventRef": "8b791d231f26f5951b6cf7be4759e38c",
@@ -10063,58 +10020,10 @@
       "end": "2027-03-09T22:30:00"
     },
     {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-03-10T12:00:00",
-      "end": "2027-03-10T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-03-11T00:00:00",
-      "end": "2027-03-11T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-03-12T12:00:00",
-      "end": "2027-03-12T22:00:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-03-13T12:00:00",
-      "end": "2027-03-13T22:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-03-14T12:00:00",
-      "end": "2027-03-14T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-03-17T12:00:00",
-      "end": "2027-03-17T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-03-18T00:00:00",
-      "end": "2027-03-18T00:00:00"
-    },
-    {
       "eventRef": "a6971df19155f0bbc27a263a631fb505",
       "allDay": false,
       "start": "2027-03-18T19:00:00",
       "end": "2027-03-18T23:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-03-19T12:00:00",
-      "end": "2027-03-19T22:00:00"
     },
     {
       "eventRef": "28922011c9e5ced3517e2d59de660ce2",
@@ -10129,40 +10038,10 @@
       "end": "2027-03-20T23:30:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-03-20T12:00:00",
-      "end": "2027-03-20T22:00:00"
-    },
-    {
       "eventRef": "34a216439e8ccf8d875db7e64bfeadc5",
       "allDay": false,
       "start": "2027-03-21T11:00:00",
       "end": "2027-03-21T18:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-03-21T12:00:00",
-      "end": "2027-03-21T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-03-24T12:00:00",
-      "end": "2027-03-24T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-03-25T00:00:00",
-      "end": "2027-03-25T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-03-26T12:00:00",
-      "end": "2027-03-26T22:00:00"
     },
     {
       "eventRef": "72b30aad8cbb35cf1a7537bef52a61b7",
@@ -10177,12 +10056,6 @@
       "end": "2027-03-27T18:00:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-03-27T12:00:00",
-      "end": "2027-03-27T22:00:00"
-    },
-    {
       "eventRef": "25e75ac9bce0a9040dd68633ef5e9729",
       "allDay": false,
       "start": "2027-03-27T20:00:00",
@@ -10195,70 +10068,16 @@
       "end": "2027-03-27T22:00:00"
     },
     {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-03-28T12:00:00",
-      "end": "2027-03-28T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-03-31T12:00:00",
-      "end": "2027-03-31T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-04-01T00:00:00",
-      "end": "2027-04-01T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-04-02T12:00:00",
-      "end": "2027-04-02T22:00:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-04-03T12:00:00",
-      "end": "2027-04-03T22:00:00"
-    },
-    {
       "eventRef": "1499f7c2f6e553f68c2981e1fcb7801c",
       "allDay": false,
       "start": "2027-04-03T19:00:00",
       "end": "2027-04-03T23:00:00"
     },
     {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-04-04T12:00:00",
-      "end": "2027-04-04T20:00:00"
-    },
-    {
       "eventRef": "bd0ee07e32bffb794c999c0755281746",
       "allDay": false,
       "start": "2027-04-04T20:00:00",
       "end": "2027-04-04T23:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-04-07T12:00:00",
-      "end": "2027-04-07T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-04-08T00:00:00",
-      "end": "2027-04-08T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-04-09T12:00:00",
-      "end": "2027-04-09T22:00:00"
     },
     {
       "eventRef": "50159a469678a94ac0eb9f14f4c543d5",
@@ -10279,12 +10098,6 @@
       "end": "2027-04-10T23:00:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-04-10T12:00:00",
-      "end": "2027-04-10T22:00:00"
-    },
-    {
       "eventRef": "121beba44cee14ec5f8b03d37608607b",
       "allDay": false,
       "start": "2027-04-10T20:00:00",
@@ -10297,34 +10110,10 @@
       "end": "2027-04-11T20:00:00"
     },
     {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-04-11T12:00:00",
-      "end": "2027-04-11T20:00:00"
-    },
-    {
       "eventRef": "bd9484e5bb352f647baabed7f5af8e2a",
       "allDay": false,
       "start": "2027-04-11T19:00:00",
       "end": "2027-04-11T23:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-04-14T12:00:00",
-      "end": "2027-04-14T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-04-15T00:00:00",
-      "end": "2027-04-15T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-04-16T12:00:00",
-      "end": "2027-04-16T22:00:00"
     },
     {
       "eventRef": "94d50af1a391138c7911e61037f32b8c",
@@ -10333,70 +10122,16 @@
       "end": "2027-04-17T15:00:00"
     },
     {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-04-17T12:00:00",
-      "end": "2027-04-17T22:00:00"
-    },
-    {
       "eventRef": "72d51d76a883c30e52242706b071fccc",
       "allDay": false,
       "start": "2027-04-17T17:30:00",
       "end": "2027-04-17T21:30:00"
     },
     {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-04-18T12:00:00",
-      "end": "2027-04-18T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-04-21T12:00:00",
-      "end": "2027-04-21T21:00:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-04-22T00:00:00",
-      "end": "2027-04-22T00:00:00"
-    },
-    {
-      "eventRef": "d51caee20e96fdc669f30b83983144cd",
-      "allDay": false,
-      "start": "2027-04-23T12:00:00",
-      "end": "2027-04-23T22:00:00"
-    },
-    {
-      "eventRef": "c2106ac5e85d8d0357df7d81c2d66983",
-      "allDay": false,
-      "start": "2027-04-24T12:00:00",
-      "end": "2027-04-24T22:00:00"
-    },
-    {
-      "eventRef": "876a622adfd457c620fdc2acd907f21f",
-      "allDay": false,
-      "start": "2027-04-25T12:00:00",
-      "end": "2027-04-25T20:00:00"
-    },
-    {
-      "eventRef": "ec295b84007bdf76a173bd149f036710",
-      "allDay": false,
-      "start": "2027-04-28T12:00:00",
-      "end": "2027-04-28T21:00:00"
-    },
-    {
       "eventRef": "7b10ad4c24095eac250858d2c6b0afec",
       "allDay": false,
       "start": "2027-04-28T19:30:00",
       "end": "2027-04-28T23:30:00"
-    },
-    {
-      "eventRef": "3dba4e5acbf89e93f07bd868d8da7040",
-      "allDay": true,
-      "start": "2027-04-29T00:00:00",
-      "end": "2027-04-29T00:00:00"
     },
     {
       "eventRef": "2a02af1bc16e65a721b8f5f6ad99be5d",
@@ -10451,6 +10186,12 @@
       "allDay": false,
       "start": "2027-06-26T20:00:00",
       "end": "2027-06-26T23:00:00"
+    },
+    {
+      "eventRef": "e478a00f03cda55983e354766122fb1d",
+      "allDay": false,
+      "start": "2027-07-16T19:00:00",
+      "end": "2027-07-16T23:00:00"
     },
     {
       "eventRef": "4c87944a3bc186a2414d494ecdf4cbb5",
