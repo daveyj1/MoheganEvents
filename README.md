@@ -1,85 +1,123 @@
 # Mohegan Sun Events
 
-A React Native showcase app built with [Expo](https://expo.dev) (SDK 58, TypeScript, Expo Router). It shows upcoming events and promotions in a two-column grid, using a local snapshot (`events.json`) that mirrors the website's API response.
+A React Native showcase app built with [Expo](https://expo.dev) (SDK 58, TypeScript, Expo Router). Browse upcoming Mohegan Sun events and promotions, filter and search them, view event details, and "buy" tickets that are saved on the device.
 
-## Try it on your phone
+The event data comes from a local snapshot (`events.json`) that mirrors the response of the Mohegan Sun website's event search API.
 
-1. Install **Expo Go** from the [App Store](https://apps.apple.com/app/expo-go/id982107779) or [Google Play](https://play.google.com/store/apps/details?id=host.exp.exponent).
-2. Scan the QR code the presenter shares:
-   - **iPhone:** use the Camera app.
-   - **Android:** use the scanner in Expo Go.
+## Features
 
-If it says the project is incompatible, update Expo Go from the store. The app needs the version that supports SDK 58.
+- **Events tab:** a two-column grid of events with search, lazy loading (20 at a time), and an empty state.
+- **Filters:** a bottom sheet with dropdowns for event type, venue, and promo category, a date-range calendar, and a Clear Filters button. Active filters show as pills under the search bar.
+- **Event details:** image, date, description, and a Get Tickets button. Promotions show a Promo pill instead, since they have no tickets.
+- **Ticket purchase:** an order sheet to pick a quantity, a simulated purchase with a loading overlay, and a confirmation screen. Buying more tickets for the same event adds to the existing order.
+- **My Tickets tab:** saved orders, each opening a ticket with a fake barcode and options to sell the tickets or buy more.
 
-## Running it yourself
+## Running it locally
 
-You need Node.js (20 or newer) and the Expo Go app on your phone.
+You need:
+
+- **Node.js 22.13 or newer** (Node 24 recommended). Expo SDK 58 doesn't support older versions.
+- **Expo Go** on your phone, from the [App Store](https://apps.apple.com/app/expo-go/id982107779) or [Google Play](https://play.google.com/store/apps/details?id=host.exp.exponent). It must be a version that supports SDK 58.
 
 ```bash
-git clone <repo-url> mohegansun
-cd mohegansun
+git clone https://github.com/daveyj1/MoheganEvents.git
+cd MoheganEvents
 npm install
 npm start
 ```
 
-Scan the QR code in the terminal with your phone. Your phone and computer must be on the same Wi-Fi.
+Scan the QR code in the terminal: on iPhone with the Camera app, on Android with the scanner in Expo Go. Your phone and computer must be on the same Wi-Fi.
 
-- **Different network, VPN, or a video call:** run `npm run tunnel` instead. It works from anywhere.
-- **Simulator:** press `i` (iOS, macOS only) or `a` (Android) in the terminal.
-
-## Presenting to a group
-
-There are two ways to get the app onto everyone's phones.
-
-**Option 1: live from your computer (no account needed)**
-
-```bash
-npm run tunnel
-```
-
-Share the QR code (on screen or in the call chat). Everyone scans it with Expo Go. It works only while your computer is running the server.
-
-**Option 2: a link that keeps working (free Expo account)**
-
-```bash
-npm install -g eas-cli
-eas login
-eas init                # one time: links the project to your Expo account
-eas update:configure    # one time
-eas update --branch preview --message "Showcase build"
-```
-
-This publishes the app to Expo's servers. Open the project on [expo.dev](https://expo.dev) to get a QR code and link that anyone can open in Expo Go, even when your computer is off. Run the last command again after making changes.
+- **Different network, VPN, or a video call:** run `npm run tunnel` instead.
+- **Simulator or emulator:** press `i` (iOS Simulator, macOS with Xcode) or `a` (Android emulator) in the terminal.
 
 ## Project structure
 
 ```
 src/
-  app/                  Screens (Expo Router: every file here is a route)
-    _layout.tsx         Root layout: the Stack navigator and header
-    index.tsx           Home screen: loads events and shows the grid
+  app/                        Screens (Expo Router: every file here is a route)
+    _layout.tsx               Root Stack navigator, header styling, status bar, splash overlay
+    (tabs)/
+      _layout.tsx             Bottom tab bar (Events, My Tickets)
+      index.tsx               Events: search, filters sheet, lazy-loaded grid
+      myTickets.tsx           My Tickets: list of saved orders
+    event/
+      [id].tsx                Event details, Get Tickets, purchase loading overlay
+      [id]/
+        orderSheet.tsx        Order sheet (form sheet): pick a quantity and purchase
+        confirmation.tsx      Purchase confirmation
+    ticket/
+      [id].tsx                A single ticket: details, fake barcode, sell / buy more
   components/
-    EventTile.tsx       One event card
+    index.ts                  Barrel file: re-exports every component
+    BottomSheet.tsx           Reusable modal bottom sheet
+    CalendarModal.tsx         Date-range picker (react-native-calendars)
+    DateRangePill.tsx         Shows the selected date range
+    EventTile.tsx             One event card in the grid
+    FilterDropdown.tsx        Dropdown field that opens a list of options in a sheet
+    FilterPills.tsx           Row of pills (active filters, display only)
+    PrimaryButton.tsx         Main call-to-action button
+    PromoPill.tsx             "Promo" label for promotions
+    PurchaseCard.tsx          One saved order on the My Tickets tab
+    SearchBar.tsx             Search input
+    SplashScreen.tsx          Logo splash that fades out on launch
   constants/
-    theme.ts            Colors and text styles
+    theme.ts                  Colors and text styles
+    eventTypes.ts             Event type filter options
+    venues.ts                 Venue filter options
+    promoCategories.ts        Promo category filter options
   data/
-    events.ts           Event type + getEvents() (reads events.json)
+    events.ts                 Event types, getEvents() (reads events.json), image URLs
+    descriptions.ts           getDescription() (reads descriptions.json)
+    purchases.ts              Saved orders in AsyncStorage: get, add, remove
   utils/
-    formatDate.ts       "2026-12-06T20:00:00" -> "Sunday December 6"
-    formatTime.ts       "2026-12-06T20:00:00" -> "8:00pm"
-events.json             Event data snapshot
-app.json                Expo app config
-eas.json                EAS settings (for sharing via EAS Update)
+    filterEvents.ts           Applies search text and filters to the event list
+    formatDate.ts             Date formatting helpers
+    formatTime.ts             Time formatting helper
+    extractDescription.ts     Pulls a description out of an event web page's HTML
+scripts/
+  build-descriptions.ts       Builds descriptions.json from the event web pages
+assets/                       App icons, splash image, Mohegan Sun logo
+events.json                   Event data snapshot
+descriptions.json             Event descriptions, generated by `npm run descriptions`
+app.json                      Expo app config
+eas.json                      EAS Build / Update settings
 ```
 
 ## Scripts
 
-| Script              | What it does                                  |
-| ------------------- | --------------------------------------------- |
-| `npm start`         | Start the dev server                          |
-| `npm run tunnel`    | Start the dev server, reachable from anywhere |
-| `npm run lint`      | Check the code with ESLint                    |
-| `npm run typecheck` | Check TypeScript types                        |
+| Script                 | What it does                                                                                   |
+| ---------------------- | ---------------------------------------------------------------------------------------------- |
+| `npm start`            | Start the dev server                                                                           |
+| `npm run tunnel`       | Start the dev server, reachable from any network                                               |
+| `npm run ios`          | Start the dev server and open the iOS Simulator                                                |
+| `npm run android`      | Start the dev server and open the Android emulator                                             |
+| `npm run lint`         | Check the code with ESLint                                                                     |
+| `npm run typecheck`    | Check TypeScript types                                                                         |
+| `npm run descriptions` | Rebuild `descriptions.json` (needs internet and Node 22.18+; run after updating `events.json`) |
+
+## Trade-offs and production considerations
+
+### Trade-offs I made
+
+- **Static data instead of the live API.** The site's event search API works, but for a demo a local snapshot is faster, works offline, and never changes mid-presentation. `getEvents()` is the single place that would switch to a network call.
+- **Descriptions built ahead of time.** The API has no descriptions, so a script scrapes each event page once and saves them to `descriptions.json`, rather than the app loading web pages at runtime.
+- **Stay compatible with Expo Go.** Anyone can run the app by scanning a QR code, with no native build. That ruled out libraries with custom native code, so the bottom sheet is built on React Native's `Modal`, and the splash screen is a JavaScript overlay (Expo Go doesn't show a custom native splash).
+- **Filtering and paging in memory.** All events load once, then search, filters, and "load 20 more" work on that list, with an artificial delay to show the loading spinner. That's simple and fast for about 200 events.
+- **AsyncStorage for tickets.** Purchases are saved on the device only, with no account or server. This is enough to show the full buy, view, and sell flow.
+- **Simulated purchase.** Prices are placeholders (`$XX.XX`), the purchase is a timed delay, and the barcode is drawn from the order id and can't be scanned.
+- **Dropdowns instead of filter pills.** With this many venues and types, a row of pills was hard to scan, so the filters moved into dropdowns inside a bottom sheet.
+
+### Changes for a production build
+
+- **Live data:** fetch from the API with caching and background refresh (e.g. TanStack Query), loading and error states with retry, and server-side search and paging.
+- **Accounts and real purchases:** sign-in, a payments provider, and tickets stored on a server, so they're tied to the user and available across devices. Sensitive data would go in secure storage, not AsyncStorage.
+- **Real tickets:** scannable barcodes or QR codes generated by the backend, plus Apple Wallet / Google Wallet passes.
+- **Native features:** move to a development build (EAS Build) so the app can use a native splash screen (`expo-splash-screen`) and native libraries like a gesture-driven bottom sheet.
+- **Performance:** `expo-image` for image caching and FlashList for long lists.
+- **Quality:** unit tests for the data and filter helpers, component tests for key screens, end-to-end tests for the purchase flow, crash reporting, and analytics.
+- **Release setup:** a real bundle identifier (currently `com.yourteam.mohegansun`), app icons, store listings, and EAS Update for over-the-air fixes.
+- **Accessibility and time zones:** a full screen reader pass, and event times shown in the venue's time zone.
 
 ## Troubleshooting
 
