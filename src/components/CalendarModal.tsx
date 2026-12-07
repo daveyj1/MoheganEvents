@@ -12,6 +12,7 @@ type CalendarModalProps = {
   onCancel: () => void;
 };
 
+// Calendar modal used in the filters bottom sheet implemented using the react-native-calendars package
 export function CalendarModal({
   visible,
   startDate,
@@ -94,6 +95,7 @@ export function CalendarModal({
   );
 }
 
+// Sets the description string at the top of the calendar modal
 function describeRange(
   startDate: string | null,
   endDate: string | null,
@@ -103,6 +105,7 @@ function describeRange(
   return `${formatDate(startDate)} – ${formatDate(endDate)}`;
 }
 
+// Converts start and end dates into the format that the calendar component expects
 function buildMarkedDates(startDate: string | null, endDate: string | null) {
   const marked: Record<
     string,

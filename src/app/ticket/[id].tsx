@@ -20,16 +20,20 @@ type Ticket = {
   event: Event;
 };
 
+// Screen where use can look at a purchased ticket and buy more of the same event
+// or sell the ticket (Remove it from the async storage)
 export default function TicketScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const [ticket, setTicket] = useState<Ticket | null | undefined>(undefined);
 
+  // Loads the ticket from async storage and matches it to an event in the event data
   useFocusEffect(
     useCallback(() => {
       loadTicket(id).then(setTicket);
     }, [id]),
   );
 
+  // Loading State
   if (ticket === undefined) {
     return (
       <View style={[styles.container, styles.centered]}>
@@ -38,6 +42,7 @@ export default function TicketScreen() {
     );
   }
 
+  // Ticket not found state
   if (ticket === null) {
     return (
       <View style={[styles.container, styles.centered]}>
@@ -48,6 +53,7 @@ export default function TicketScreen() {
 
   const { purchase, event } = ticket;
 
+  // Shows a modal to the user when tapping on the sell ticket button
   function confirmSell() {
     Alert.alert(
       "Sell tickets?",
@@ -109,6 +115,7 @@ export default function TicketScreen() {
   );
 }
 
+// Quick links under the ticket for buying/selling tickets
 function ActionRow({
   icon,
   title,
@@ -130,6 +137,7 @@ function ActionRow({
   );
 }
 
+// Builds a barcode based on the purchase id of the ticket
 function Barcode({ code }: { code: string }) {
   return (
     <View style={styles.barcode} accessibilityLabel={`Barcode ${code}`}>
@@ -156,6 +164,7 @@ function barWidths(code: string): number[] {
   return widths;
 }
 
+// Takes the ticket id and finds the matching data inside of the event data
 async function loadTicket(id: string): Promise<Ticket | null> {
   const [purchase, events] = await Promise.all([getPurchase(id), getEvents()]);
   if (purchase === null) return null;

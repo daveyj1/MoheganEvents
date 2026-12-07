@@ -18,6 +18,7 @@ type FilterDropdownProps = {
   onSelect: (option: string) => void;
 };
 
+// Filter drop downs used for the different values in the filter bottom sheet
 export function FilterDropdown({
   label,
   options,

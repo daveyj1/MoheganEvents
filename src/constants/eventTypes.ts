@@ -1,5 +1,6 @@
 export const ALL_TYPES = "All Types";
 
+// Event types used by the different events
 export const EVENT_TYPES = [
   ALL_TYPES,
   "Family",

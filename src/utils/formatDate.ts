@@ -15,6 +15,7 @@ const MONTHS = [
   'December',
 ];
 
+// Date formatting utilities
 export function formatDate(dateString: string): string {
   const datePart = dateString.split('T')[0]; // '2026-12-06'
   const [year, month, day] = datePart.split('-').map(Number);
@@ -23,7 +24,7 @@ export function formatDate(dateString: string): string {
   const weekday = DAYS[date.getDay()];
   const monthName = MONTHS[month - 1];
 
-  return `${weekday} ${monthName} ${day}`;
+  return `${weekday}\n${monthName} ${day}`;
 }
 
 // "2026-12-08" -> "Dec 8"

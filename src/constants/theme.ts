@@ -1,3 +1,4 @@
+// Reusable color pallet
 export const colors = {
   pink: 'rgb(149, 82, 152)',
   lightPink: 'rgb(129, 72, 132)',
@@ -10,6 +11,7 @@ export const colors = {
   pinkBackground: 'rgb(221, 207, 226)',
 };
 
+// Reusable styles for different text types
 export const text = {
   subText: {
     fontSize: 16,

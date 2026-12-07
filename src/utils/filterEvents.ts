@@ -13,6 +13,8 @@ export type EventFilters = {
   endDate?: string | null;
 };
 
+
+// Utility file used to filter the events data based on filters set by the user
 export function filterEvents(events: Event[], filters: EventFilters): Event[] {
   const {
     searchText = '',
@@ -26,7 +28,6 @@ export function filterEvents(events: Event[], filters: EventFilters): Event[] {
   const query = searchText.trim().toLowerCase();
 
   return events.filter((event) => {
-    // The values of this event's tags, e.g. ["Poker", "Promotions", "Upcoming"]
     const tags = event.cqTags.map((tag) => tag.value);
 
     const matchesType = type === ALL_TYPES || event.category === type;

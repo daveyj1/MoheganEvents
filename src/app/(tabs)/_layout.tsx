@@ -26,7 +26,7 @@ export default function TabsLayout() {
         }}
       />
       <Tabs.Screen
-        name="tickets" // matches (tabs)/tickets.tsx
+        name="myTickets" // matches (tabs)/myTickets.tsx
         options={{
           title: "My Tickets",
           tabBarIcon: ({ focused, size }) => (

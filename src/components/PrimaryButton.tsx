@@ -9,6 +9,7 @@ type PrimaryButtonProps = {
   disabled?: boolean;
 };
 
+// Primary button used throughout the application
 export function PrimaryButton({
   title,
   onPress,

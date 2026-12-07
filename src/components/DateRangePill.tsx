@@ -9,6 +9,7 @@ type DateRangePillProps = {
   onClear: () => void;
 };
 
+// Pill component inside of the filters drop down to show the selected dates
 export function DateRangePill({
   startDate,
   endDate,

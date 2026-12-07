@@ -13,12 +13,14 @@ import { colors, text } from "@/constants/theme";
 import { getEvents, type Event } from "@/data/events";
 import { formatDateTime } from "@/utils/formatDate";
 
+// Confirmation screen to display details of a ticket purchase
 export default function ConfirmationScreen() {
   const { id, count } = useLocalSearchParams<{ id: string; count: string }>();
   const ticketCount = Number(count ?? 0);
   const insets = useSafeAreaInsets();
   const [event, setEvent] = useState<Event | null | undefined>(undefined);
 
+  // Loads events from local storage and matches the event id to an event in the list
   useEffect(() => {
     getEvents().then((events) => {
       setEvent(events.find((e) => e.id === id) ?? null);

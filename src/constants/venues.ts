@@ -1,5 +1,6 @@
 export const ALL_VENUES = "All Venues";
 
+// Venue types found throughout the events
 export const VENUES = [
   ALL_VENUES,
   "The Legend of the Titanic",

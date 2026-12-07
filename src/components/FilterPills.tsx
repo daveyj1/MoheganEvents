@@ -7,6 +7,7 @@ type FilterPillsProps = {
   onSelect?: (option: string) => void;
 };
 
+// Pill components used to show the user which filters are actively selected
 export function FilterPills({ options, selected, onSelect }: FilterPillsProps) {
   return (
     <ScrollView

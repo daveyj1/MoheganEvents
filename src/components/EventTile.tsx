@@ -4,11 +4,14 @@ import { colors, text } from "@/constants/theme";
 import { getImageUrl, type Event } from "@/data/events";
 import { formatDate } from "@/utils/formatDate";
 import { formatTime } from "@/utils/formatTime";
+import { PromoPill } from "./PromoPill";
 
 type EventTileProps = {
   event: Event;
 };
 
+// Tile component used on the main screen to showcase events
+// Data for these was gathered from the Mohegan Sun events page
 export function EventTile({ event }: EventTileProps) {
   return (
     <Link href={{ pathname: "/event/[id]", params: { id: event.id } }} asChild>
@@ -27,6 +30,7 @@ export function EventTile({ event }: EventTileProps) {
           </View>
           <View style={styles.details}>
             <Text style={text.header}>{event.title}</Text>
+            {event.dropdown === "Promo" && <PromoPill />}
             {event?.location && (
               <Text style={text.body}>
                 {formatTime(event.startDate)} at {event.location}

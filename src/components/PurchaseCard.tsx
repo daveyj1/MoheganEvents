@@ -10,6 +10,7 @@ type PurchaseCardProps = {
   count: number;
 };
 
+// Tile to display purchased tickets on My Tickets screen
 export function PurchaseCard({ purchaseId, event, count }: PurchaseCardProps) {
   return (
     <Link

@@ -7,7 +7,8 @@ import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { PrimaryButton } from "@/components";
 import { addPurchase } from "@/data/purchases";
 
-export default function TicketsSheet() {
+// Form sheet where the user sees the prices of their order and quantity of tickets before purchase
+export default function OrderSheet() {
   const [count, setCount] = useState<number>(0);
   const insets = useSafeAreaInsets();
   const { id } = useLocalSearchParams<{ id: string }>();
@@ -61,10 +62,9 @@ export default function TicketsSheet() {
           disabled={count === 0}
           onPress={async () => {
             await addPurchase(id, count);
-            router.back();
-            router.push({
-              pathname: "/event/[id]/confirmation",
-              params: { id, count: String(count) },
+            router.dismissTo({
+              pathname: "/event/[id]",
+              params: { id, purchasedCount: String(count) },
             });
           }}
         />

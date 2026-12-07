@@ -6,6 +6,7 @@ type SearchBarProps = {
   onChangeText: (text: string) => void;
 };
 
+// Search bar used on the main events screen
 export function SearchBar({ value, onChangeText }: SearchBarProps) {
   return (
     <View style={styles.container}>

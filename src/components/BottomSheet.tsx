@@ -10,6 +10,7 @@ type BottomSheetProps = {
   children: ReactNode;
 };
 
+// Bottom sheet component used to house the filter settings
 export function BottomSheet({
   visible,
   title,

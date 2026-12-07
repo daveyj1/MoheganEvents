@@ -17,9 +17,11 @@ type Order = {
   event: Event;
 };
 
+// Ticket screen where the user sees their purchased tickets and can interact with them
 export default function MyTicketsScreen() {
   const [orders, setOrders] = useState<Order[] | null>(null);
 
+  // Loads ticket purchases from local async storage
   useFocusEffect(
     useCallback(() => {
       loadOrders().then(setOrders);
@@ -34,6 +36,7 @@ export default function MyTicketsScreen() {
     );
   }
 
+  // Empty state for no purchases
   if (orders.length === 0) {
     return (
       <View style={[styles.container, styles.centered]}>
@@ -42,6 +45,7 @@ export default function MyTicketsScreen() {
     );
   }
 
+  // Renders ticket item list
   return (
     <FlatList
       style={styles.container}
@@ -59,6 +63,7 @@ export default function MyTicketsScreen() {
   );
 }
 
+// Finds purchased tickets from async storage that are available in event data
 async function loadOrders(): Promise<Order[]> {
   const [purchases, events] = await Promise.all([getPurchases(), getEvents()]);
 
